@@ -10,6 +10,15 @@ Quy tắc trình bày (áp dụng cho mọi bước):
 - Giao bài **từng phần một**, không dồn 2-3 phần trong một tin nhắn. Chữa xong phần này mới giao phần tiếp.
 - Khi chữa, mỗi câu phải kèm **đề gốc ngay phía trên** (trích nguyên văn), rồi bài làm của người học, rồi ✅/❌ + giải thích.
 
+Lưu bài gần nhất (để người học bận vẫn xem lại được, mở tab mới vẫn học tiếp được):
+- Chỉ dùng MỘT file `bai-gan-nhat.md`, ghi đè mỗi lần, không lưu lịch sử.
+- Khi **chữa xong** một phần: ghi kết quả chữa đầy đủ (đề gốc, bài làm, ✅/❌ + giải thích, bản sửa, điểm, kết luận) vào file.
+- Khi **giao đề**: ghi nguyên văn đề vào file, đánh dấu `- CHƯA LÀM`.
+- Khi người học đã đọc phần chữa (gửi bài tiếp theo, hoặc nói đã xem): xóa phần chữa đó khỏi file, chỉ giữ đề đang chờ làm (nếu có).
+- Ghi tiến độ dở dang vào cột Ghi chú của `progress.md` (vd "đang chờ luyện lại lần 1 Phần 2").
+- Khi tiếp tục một ngày `đang học`: đọc `bai-gan-nhat.md` và Ghi chú trong `progress.md`. Nếu có phần chữa chưa đọc thì cho xem trước, rồi giao lại đúng đề đã lưu (không ra đề mới), bỏ qua các bước đã xong.
+- Khi Ngày N chuyển sang `xong` thì xóa nội dung `bai-gan-nhat.md`.
+
 ## 1. Xác định Ngày N
 - Đọc `progress.md`. Nếu có `$ARGUMENTS` thì N = số đó; nếu không, N = dòng `đang học` đầu tiên, không có thì dòng `chưa học` đầu tiên.
 - Nếu có ngày khác N đang `đang học`: hỏi người học muốn tiếp tục ngày đó hay chuyển sang Ngày N, rồi DỪNG chờ trả lời.
@@ -30,7 +39,7 @@ Quy tắc trình bày (áp dụng cho mọi bước):
 ## 4. Bài luyện (bước 3, 4)
 - Gọi subagent `quizzer` với: Ngày N, chủ điểm, chế độ `practice`.
 - Giao **Phần 1 (câu kiểm tra hiểu)** trước. **DỪNG chờ bài.** Ghi nhớ nguyên văn đề để chuyển cho reviewer.
-- Chữa Phần 1 (bước 5), rồi mới giao **Phần 2 (đề viết văn + bảng 5 động từ mới)**. **DỪNG chờ bài.**
+- Chữa Phần 1 (bước 5), rồi mới giao **Phần 2 (đoạn văn tiếng Việt để dịch sang tiếng Anh + bảng 5 động từ mới)**. **DỪNG chờ bài.**
 
 ## 5. Chữa bài (bước 5, 6)
 - Mỗi lần người học gửi một phần: gọi subagent `reviewer` với Ngày N, chủ điểm, nguyên văn đề phần đó và nguyên văn bài làm; dặn reviewer trích đề gốc phía trên mỗi câu chữa.

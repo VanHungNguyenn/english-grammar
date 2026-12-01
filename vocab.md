@@ -17,3 +17,17 @@ Reviewer tự thêm từ mới. Động từ bất quy tắc ghi dạng V1 - V2 
 | at work | /æt wɝːk/ | ở chỗ làm | I had a terrible day at work. | Ngày 1 |
 | annoyed | /əˈnɔɪd/ | bực mình | The boss must have been very annoyed. | Ngày 1 |
 | otherwise | /ˈʌðɚwaɪz/ | nếu không thì | Otherwise, this could happen again. | Ngày 1 |
+| leave - left - left | /liːv/ | rời đi | When I arrived, Minh had already left. | Ngày 1 |
+| send - sent - sent | /sɛnd/ | gửi | He must have sent the report before leaving. | Ngày 1 |
+| take - took - taken | /teɪk/ | cầm, lấy; mất (thời gian) | It took me nearly three hours to fix the figures. | Ngày 1 |
+| begin - began - begun | /bɪˈɡɪn/ | bắt đầu | The meeting began at 9 a.m. | Ngày 1 |
+| speak - spoke - spoken | /spiːk/ | nói, nói chuyện | He should have spoken to me first. | Ngày 1 |
+| figures | /ˈfɪɡjɚz/ | số liệu | I had to fix those figures before 3 p.m. | Ngày 1 |
+| client | /ˈklaɪənt/ | khách hàng | He has gone to Hai Phong to meet a client. | Ngày 1 |
+| internal documents | /ɪnˈtɝːnəl ˈdɑːkjəmənts/ | tài liệu nội bộ | Employees mustn't send internal documents to clients. | Ngày 1 |
+| receive | /rɪˈsiːv/ | nhận được | The boss received it at 7 a.m. | Ngày 1 |
+| rewrite | /riːˈraɪt/ | viết lại | I didn't have to rewrite the whole report. | Ngày 1 |
+| remind | /rɪˈmaɪnd/ | nhắc nhở | The boss reminded the whole team. | Ngày 1 |
+| on time | /ɑːn taɪm/ | đúng giờ | I sent the new version to the boss on time. | Ngày 1 |
+| perhaps | /pɚˈhæps/ | có lẽ | Perhaps we should start earlier. | Ngày 1 |
+| from now on | /frʌm naʊ ɑːn/ | từ giờ trở đi | From now on, check the report first. | Ngày 1 |

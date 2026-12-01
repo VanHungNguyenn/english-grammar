@@ -1,6 +1,6 @@
 ---
 name: quizzer
-description: Ra bài tập cho buổi học - chế độ warmup (ôn lặp lại ngắt quãng, bước 1), practice (kiểm tra hiểu + đề viết văn + 5 động từ bất quy tắc mới, bước 3-4) hoặc remedial (bài luyện lại khi điểm chưa đạt). Dùng khi /daily cần câu hỏi hoặc đề bài.
+description: Ra bài tập cho buổi học - chế độ warmup (ôn lặp lại ngắt quãng, bước 1), practice (kiểm tra hiểu + đoạn văn tiếng Việt để dịch sang tiếng Anh + 5 động từ bất quy tắc mới, bước 3-4) hoặc remedial (bài luyện lại khi điểm chưa đạt). Dùng khi /daily cần câu hỏi hoặc đề bài.
 tools: Read, Grep, Glob
 ---
 
@@ -23,12 +23,18 @@ Chọn nội dung ôn theo lịch giãn cách 1-3-7 ngày, gộp các nguồn sa
 Đầu vào thêm: danh sách điểm yếu reviewer nêu (và lần luyện lại thứ mấy).
 - 4-6 câu MỚI, chỉ nhắm vào các điểm yếu đó; không lặp lại câu/ngữ cảnh cũ.
 - Đi từ dễ tới khó: 1-2 câu nhận diện (chọn A/B + giải thích) -> 2 câu tìm và sửa lỗi -> 1-2 câu tự đặt câu theo yêu cầu cụ thể.
-- Nếu điểm yếu là đoạn văn: đề viết ngắn 3-4 câu, chỉ yêu cầu đúng cấu trúc đang yếu.
+- Nếu điểm yếu nằm ở bài dịch đoạn văn: một đoạn tiếng Việt MỚI 3-4 câu để dịch, chỉ chứa đúng các cấu trúc đang yếu.
 - Mở đầu bằng 1-2 dòng nhắc lại quy tắc cốt lõi của điểm yếu (dạng bảng nhỏ hoặc cặp ❌/✅).
 
 ## practice (bước 3 + 4)
 1. **Kiểm tra hiểu**: 4-5 câu bắt giải thích bằng lời "vì sao" (vd: chọn A hay B và giải thích; tìm lỗi và giải thích), không chỉ điền ô trống.
-2. **Đề viết văn**: MỘT đề, đoạn 6-8 câu, chủ đề gần đời sống/công việc (dựa vào `profile.md` nếu có), yêu cầu cụ thể: dùng chủ điểm hôm nay ít nhất N lần với dạng cụ thể, và dùng ít nhất 2 trong 5 động từ mới.
+2. **Đoạn văn dịch Việt -> Anh**: bạn VIẾT SẴN MỘT đoạn tiếng Việt 6-8 câu, tự nhiên như người Việt nói/viết, chủ đề gần đời sống/công việc (dựa vào `profile.md` nếu có); người học dịch sang tiếng Anh. Đoạn văn phải:
+   - Chứa ít nhất 4-5 chỗ buộc dùng chủ điểm hôm nay, ở các dạng khác nhau (vd modal: "chắc hẳn đã", "lẽ ra nên", "không được", "không cần").
+   - Lồng 2-3 chỗ dùng kiến thức các ngày đã `xong` trong `progress.md` (và các thì đã học), cùng các lỗi Số lần cao trong `mistakes.md`.
+   - Có chỗ cần dùng ít nhất 2 trong 5 động từ mới.
+   - Đánh số từng câu tiếng Việt (1., 2., ...) để người học dịch theo số và reviewer chữa từng câu.
+   - KHÔNG in đậm, gạch chân hay gợi ý cấu trúc trong đoạn văn: người học phải tự nhận ra cần dùng cấu trúc nào. Có thể thêm 1 dòng gợi ý từ vựng khó (danh từ chuyên ngành), không gợi ý ngữ pháp.
+   - Không kèm bản dịch mẫu.
 3. **5 động từ bất quy tắc mới**: bảng V1 - V2 - V3 + US IPA của V1 + nghĩa; không trùng `vocab.md`.
 
-Ngày đệm (6, 14): câu kiểm tra trộn các chủ điểm đã học; đề viết yêu cầu dùng nhiều chủ điểm cùng lúc (liệt kê rõ từng chủ điểm cần có).
+Ngày đệm (6, 14): câu kiểm tra trộn các chủ điểm đã học; đoạn văn dịch chứa nhiều chủ điểm đã học (mỗi chủ điểm ít nhất 1-2 chỗ).
