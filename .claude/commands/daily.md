@@ -1,0 +1,47 @@
+---
+description: Chạy một buổi học ngữ pháp (khởi động, học, luyện, chữa, ghi lại)
+argument-hint: [số ngày]
+---
+
+Điều phối một buổi học theo `CLAUDE.md`. Tham số: `$ARGUMENTS` (số ngày, có thể trống).
+Bạn là luồng chính: mọi bước chờ người học do bạn làm; subagent chỉ trả kết quả, không chờ.
+
+Quy tắc trình bày (áp dụng cho mọi bước):
+- Giao bài **từng phần một**, không dồn 2-3 phần trong một tin nhắn. Chữa xong phần này mới giao phần tiếp.
+- Khi chữa, mỗi câu phải kèm **đề gốc ngay phía trên** (trích nguyên văn), rồi bài làm của người học, rồi ✅/❌ + giải thích.
+
+## 1. Xác định Ngày N
+- Đọc `progress.md`. Nếu có `$ARGUMENTS` thì N = số đó; nếu không, N = dòng `đang học` đầu tiên, không có thì dòng `chưa học` đầu tiên.
+- Nếu có ngày khác N đang `đang học`: hỏi người học muốn tiếp tục ngày đó hay chuyển sang Ngày N, rồi DỪNG chờ trả lời.
+- Nếu Ngày N đã `xong`: hỏi có muốn học lại không, rồi DỪNG.
+- Cập nhật `progress.md`: Ngày N -> `đang học`. Báo: "Hôm nay: Ngày N - <chủ điểm>".
+
+## 2. Khởi động (bước 1)
+- Gọi subagent `quizzer` với: Ngày N, chủ điểm, chế độ `warmup`.
+- Đưa câu hỏi cho người học, rồi **DỪNG chờ trả lời**.
+- Khi có trả lời: chữa nhanh ✅/❌ ngay ở luồng chính (ngắn gọn).
+- Cập nhật `mistakes.md` cho vòng lặp ôn: câu ôn một lỗi cũ mà vẫn sai -> tăng Số lần, Lần cuối = `Ngày N`; sai kiểu mới -> thêm dòng. Câu đúng thì không sửa.
+- Nếu câu ôn một chủ điểm yếu (điểm < 7) giờ đã đúng hết: ghi thêm "đã ôn đạt Ngày N" vào Ghi chú ngày đó trong `progress.md`.
+
+## 3. Học bài (bước 2)
+- Gọi subagent `tutor` với: Ngày N, chủ điểm. Trình bày bài giảng.
+- Mời người học hỏi lại nếu chưa rõ; trả lời ngắn rồi sang bước 4 khi người học sẵn sàng.
+
+## 4. Bài luyện (bước 3, 4)
+- Gọi subagent `quizzer` với: Ngày N, chủ điểm, chế độ `practice`.
+- Giao **Phần 1 (câu kiểm tra hiểu)** trước. **DỪNG chờ bài.** Ghi nhớ nguyên văn đề để chuyển cho reviewer.
+- Chữa Phần 1 (bước 5), rồi mới giao **Phần 2 (đề viết văn + bảng 5 động từ mới)**. **DỪNG chờ bài.**
+
+## 5. Chữa bài (bước 5, 6)
+- Mỗi lần người học gửi một phần: gọi subagent `reviewer` với Ngày N, chủ điểm, nguyên văn đề phần đó và nguyên văn bài làm; dặn reviewer trích đề gốc phía trên mỗi câu chữa.
+- Trình bày kết quả chữa bài cho người học (đề gốc ở trên mỗi câu).
+- Nếu reviewer kết luận `Cần luyện thêm` (điểm < 7/10): gọi `quizzer` chế độ `remedial` với Ngày N, chủ điểm, danh sách điểm yếu. Giao đề, **DỪNG chờ bài**, rồi chữa bằng `reviewer` như trên (báo là bài remedial).
+- Luyện lại tối đa 2 vòng mỗi phần. Sau 2 vòng vẫn chưa đạt, hoặc người học muốn bỏ qua: đi tiếp, chủ điểm sẽ được ôn lại ở warmup các ngày sau.
+- Chỉ sang bước 6 khi đã chữa xong cả hai phần.
+
+## 6. Cập nhật tiến độ
+- Sửa `progress.md`: Ngày N -> `xong`, ghi chú ngắn theo mẫu `Điểm: x/10 (P1 a, P2 b); chú ý: <1 lỗi>`. Dùng điểm lần đầu, ghi thêm "luyện lại: đạt/chưa đạt" nếu có. Quizzer dựa vào điểm này để chọn chủ điểm yếu cho warmup.
+
+## 7. Tóm tắt cuối buổi
+- Lỗi mới / lỗi lặp lại, từ vựng mới (theo báo cáo của reviewer).
+- Gợi ý ngày kế tiếp: Ngày N+1 - <chủ điểm>, và một lỗi nên để ý.
