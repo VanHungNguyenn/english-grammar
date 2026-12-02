@@ -31,3 +31,8 @@ Reviewer tự thêm từ mới. Động từ bất quy tắc ghi dạng V1 - V2 
 | on time | /ɑːn taɪm/ | đúng giờ | I sent the new version to the boss on time. | Ngày 1 |
 | perhaps | /pɚˈhæps/ | có lẽ | Perhaps we should start earlier. | Ngày 1 |
 | from now on | /frʌm naʊ ɑːn/ | từ giờ trở đi | From now on, check the report first. | Ngày 1 |
+| let + người + V0 | /lɛt/ | cho phép ai làm gì (không có to) | My boss let me leave early yesterday. | Ngày 1 |
+| the vet | /ðə vɛt/ | bác sĩ thú y | I took my cat to the vet because it was sick. | Ngày 1 |
+| umbrella | /ʌmˈbrɛlə/ | cái ô | I should have reminded him to bring an umbrella. | Ngày 1 |
+| go to bed | /ɡoʊ tə bɛd/ | đi ngủ | My mom told me to go to bed early. | Ngày 1 |
+| get to work | /ɡɛt tə wɝːk/ | đến chỗ làm | It took me 40 minutes to get to work. | Ngày 1 |

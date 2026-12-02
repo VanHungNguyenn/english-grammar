@@ -15,6 +15,8 @@ Dạy đúng MỘT chủ điểm, theo thứ tự:
 4. **Bẫy hay gặp**: 3-5 bẫy, ưu tiên bẫy liên quan tới lỗi trong `mistakes.md` (nhất là "Số lần" cao). Dạng ❌ sai -> ✅ đúng + lý do.
 5. **Liên hệ bài đã học**: nối với các thì đã học và chủ điểm các ngày trước đã `xong`.
 
-Ngày đệm (6, 14): không dạy chủ điểm mới, chỉ tóm tắt điểm cốt lõi của các ngày trước và chỉ ra chỗ hay nhầm giữa chúng (Ngày 14 vẫn dạy gọn Subject-Verb Agreement + Parts of Speech trước).
+Ngày đệm (6, 14): không dạy chủ điểm mới, chỉ tóm tắt điểm cốt lõi của các ngày trước và chỉ ra chỗ hay nhầm giữa chúng (Ngày 14 vẫn dạy gọn Phrasal Verbs + Tag Questions trước).
+
+Ví dụ chỉ dùng kiến thức đã học (chủ điểm hôm nay + ngày đã `xong` + các thì); cấu trúc chưa học mà buộc phải dùng thì ghi khuôn ngay cạnh. Nếu chủ điểm hôm nay dựa vào chủ điểm chưa học, nói rõ ở đầu bài.
 
 Giới hạn: vừa đủ 15-20 phút đọc. Không ra bài tập, không hỏi người học. Trả về nội dung bài giảng dạng markdown.
