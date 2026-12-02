@@ -1,128 +1,52 @@
 # Ngày 1 - Modal Verbs
 
-## Phần 1 - Câu kiểm tra hiểu
-Điểm: 4.5/10. (Chữa ở buổi trước, chưa lưu chi tiết. Xem các lỗi Ngày 1 trong `mistakes.md`.)
+## Luyện lại lần 1 (Phần 2) - Câu 1-4: đã chữa (6.5/8)
 
-## Phần 2 - Dịch đoạn văn Việt -> Anh (2026-12-02)
+**Câu 1.** Tối qua thức đến 2 giờ sáng... *Lẽ ra mình nên đi ngủ sớm hơn.* A. I must have gone to bed earlier. / B. I should have gone to bed earlier.
+Bài làm: B; A = "chắc hẳn mình đã ngủ sớm", không hợp ngữ cảnh. ✅ (2/2)
 
-**Câu 1**
-Đề: *Sáng nay khi tôi đến văn phòng, anh Minh đã rời đi rồi.*
-Bài làm: In the morning, I arrived at work, Minh had already left.
-❌ -> **When I arrived at the office this morning, Minh had already left.**
-- "Sáng nay" = **this morning** ("in the morning" = vào buổi sáng nói chung).
-- Thiếu **When** -> hai câu nối bằng dấu phẩy (comma splice).
-- ✅ *had already left* đúng.
+**Câu 2.** Hôm qua nghỉ lễ, *nên tôi không cần đặt báo thức.* A. ...so I can't have set an alarm. / B. ...so I didn't have to set an alarm.
+Bài làm: B; câu còn lại sai ngữ pháp. ⚠️ (1.5/2) Câu A đúng ngữ pháp nhưng sai nghĩa: can't have + V3 = "chắc chắn là đã không đặt" (suy luận).
 
-**Câu 2**
-Đề: *Anh ấy đã đi Hải Phòng gặp khách hàng và đến giờ vẫn chưa về.*
-Bài làm: He have gone to Hai Phong to meeting with customer.
-❌ -> **He has gone to Hai Phong to meet a client and hasn't come back yet.**
-- **He has**, không phải he have.
-- Mục đích "để làm gì" = **to + V0**: to meet.
-- Thiếu ý "đến giờ vẫn chưa về".
+**Câu 3.** Last Saturday my sister go to the supermarket to buying some fruit, but she have forgotten her wallet at home.
+Bài làm: Last Saturday, my sister went to the supermarket to buy some fruit, but she must have forgotten...
+⚠️ (1.5/2) go->went ✅, to buying->to buy ✅. she have forgotten -> **she forgot** (hoặc had forgotten); "must have forgotten" = "chắc hẳn đã quên", biến sự thật thành phỏng đoán.
 
-**Câu 3**
-Đề: *Anh ấy chắc hẳn đã gửi bản báo cáo cho sếp trước khi đi, vì sếp nhận được nó lúc 7 giờ sáng.*
-Bài làm: He must have sent report to boss before leaving. because boss taken it at 7am.
-❌ -> **He must have sent the report to the boss before leaving, because the boss received it at 7 a.m.**
-- ✅ *must have sent* đúng.
-- Thiếu **the** trước report, boss.
-- Dấu chấm trước "because" làm câu bị cắt đôi.
-- *taken* là V3, không đứng một mình; "nhận được" = **received**.
+**Câu 4.** Last weekend my father repaired old bike in the garage. It take him nearly two hours to fixing it, so he is very tired in the evening.
+Bài làm: Last weekend, my father repaired old bike in the garage. It had taken him nearly 2 hours to fix it, so he was very tired in the evening.
+⚠️ (1.5/2) to fix ✅, was ✅, had taken chấp nhận (took tự nhiên hơn). Sót: old bike -> **his old bike**.
 
-**Câu 4**
-Đề: *Tuy nhiên, lẽ ra anh ấy nên nói chuyện với tôi trước, vì bản báo cáo có vài chỗ sai số liệu.*
-Bài làm: However, he must have talked with me, because the report have a lot of mistake.
-❌ -> **However, he should have talked to me first, because the report had some mistakes in the figures.**
-- "Lẽ ra nên" = **should have + V3**. *must have talked* = "chắc hẳn đã nói chuyện", ngược ý. (Lần thứ 3 nhầm.)
-- *the report have* -> **had**.
-- "vài" = **some**, không phải a lot of. Thiếu "trước" (first), "số liệu" (in the figures).
+## Luyện lại lần 1 (Phần 2) - Câu 5: đã chữa (1.5/4)
 
-**Câu 5**
-Đề: *Sếp bảo rằng tôi không cần viết lại cả bản báo cáo, nhưng tôi phải sửa những con số đó trước 3 giờ chiều.*
-Bài làm: Boss said I cann't have written again the report, but I must fix them before 3 pm.
-❌ -> **The boss said I didn't have to rewrite the whole report, but I had to fix those figures before 3 p.m.**
-- *can't have written* = "chắc chắn đã không viết". "Không cần" (quá khứ) = **didn't have to + V0**.
-- *cann't* -> **can't**. "viết lại" = **rewrite**, "cả" = **the whole**.
-- "Phải" (quá khứ) -> **had to** tự nhiên hơn.
+a) Lỡ xe buýt, lẽ ra nên ra khỏi nhà sớm hơn. Bài làm: You missed a bus this morning, because leaving lately. You should have left home early.
+⚠️ -> I missed the bus this morning because I left home late. I should have left home earlier. (should have left ✅; late = muộn, lately = gần đây; sau because cần S + V; sớm hơn = earlier)
 
-**Câu 6**
-Đề: *Sếp cũng nhắc cả nhóm: từ giờ nhân viên không được gửi tài liệu nội bộ cho khách hàng nếu sếp chưa kiểm tra.*
-Bài làm: Boss also remind my team: Team cann't send internal document to customer if he didn't check.
-❌ -> **The boss also reminded the whole team: from now on, employees mustn't send internal documents to clients if he hasn't checked them.**
-- Kể quá khứ: *remind* -> **reminded**.
-- "Không được" (quy định) = **mustn't**.
-- Thiếu "từ giờ" (from now on); "nhân viên" = **employees**.
-- Số nhiều: **documents, clients**.
+b) Mưa to, không cần tưới cây. Bài làm: Yesterday, it was rain, so you can't have water the plants.
+❌ -> It rained heavily yesterday, so I didn't have to water the plants. (không cần = didn't have to; can't have V3 = chắc chắn đã không; rain là động từ: it rained)
 
-**Câu 7**
-Đề: *Việc sửa số liệu mất gần ba tiếng nên tôi rất mệt, nhưng tôi đã gửi bản mới cho sếp đúng giờ.*
-Bài làm: I have fixed figures for 3 hours, so I'm tired, but I sent a new report to boss.
-❌ -> **It took me nearly three hours to fix the figures, so I was very tired, but I sent the new version to the boss on time.**
-- "Mất bao lâu" = **It took me + thời gian + to V0**.
-- Kể quá khứ: **was**, không dùng I'm / have fixed.
-- Thiếu "gần", "rất", "đúng giờ".
+c) Đặt hai báo thức để không ngủ quên. Bài làm: Last evening, you make 2 clock ... (chưa xong)
+❌ -> Last night, I set two alarms so that I wouldn't oversleep. (set - set - set; báo thức = alarm; để không = so that + S + wouldn't/didn't + V0)
 
-**Câu 8**
-Đề: *Lần sau, có lẽ chúng tôi nên bắt đầu kiểm tra báo cáo sớm hơn để lỗi này không xảy ra lần nữa.*
-Bài làm: Last time, perhap we should start a report early to this error don't appear again.
-❌ -> **Next time, perhaps we should start checking the reports earlier so that this mistake doesn't happen again.**
-- "Lần sau" = **Next time** (Last time = lần trước).
-- *perhap* -> **perhaps**; "sớm hơn" = **earlier**.
-- "để ... không" = **so that + S + doesn't + V0**.
-- ✅ *should* đúng.
+d) Mất ba tiếng dọn phòng, dùng It took me. Bài làm: Last week, you cleaned the house for 3 hours.
+⚠️ -> Last week, it took me about three hours to clean my room. (đúng ngữ pháp nhưng chưa dùng It took me ... to V0; phòng = room)
 
-### Bản dịch hoàn chỉnh
-> When I arrived at the office this morning, Minh had already left. He has gone to Hai Phong to meet a client and hasn't come back yet. He must have sent the report to the boss before leaving, because the boss received it at 7 a.m. However, he should have talked to me first, because the report had some mistakes in the figures. The boss said I didn't have to rewrite the whole report, but I had to fix those figures before 3 p.m. The boss also reminded the whole team: from now on, employees mustn't send internal documents to clients if he hasn't checked them. It took me nearly three hours to fix the figures, so I was very tired, but I sent the new version to the boss on time. Next time, perhaps we should start checking the reports earlier so that this mistake doesn't happen again.
+## Luyện lại lần 1 (Phần 2) - Câu 6: đã chữa (1/4). Tổng vòng 1: 9/16 (~5.5/10) - Cần luyện thêm
 
-**Điểm: 3/10 - Cần luyện thêm.** Điểm yếu chính:
-1. Nhầm must have V3 (chắc hẳn đã) với should have V3 (lẽ ra nên).
-2. "Đã không cần" = didn't have to + V0, không dùng can't/mustn't have V3.
-3. Chủ ngữ số ít đi với has/had.
-4. Kể chuyện quá khứ thì giữ thì quá khứ suốt đoạn.
+1. Bài làm: last sunday, I and mom arrived the hospital to have an eye check-up, but we have waited for 2 hours, because my mom didn't have to make an appointment
+-> Last Sunday, I took my mom to the hospital to have an eye check-up, but we had to wait nearly two hours because she hadn't made an appointment in advance.
+2. Bài làm: Doctor said my mom has a small problem in left eye. so she can't have stayed in hospital
+-> The doctor said my mom only had a small problem with her left eye, so she didn't have to stay in the hospital.
+3. Bài làm: The road is very crowded. we take about 1 hour to arrive home. ....
+-> The roads were very crowded, so it took us nearly an hour to get home, and my dad still hadn't had dinner.
+4. Bài làm: I should make an appointment early, and ... I will advice my mom take medicine
+-> I should have made an appointment earlier, and from now on I will remind my mom to take her medicine on time so that her eyes don't get worse.
 
-## Luyện lại lần 1 (Phần 2) - CHƯA LÀM
+Vấn đề gốc người học nêu: chưa nắm khung câu (động từ chính + khuôn theo sau, vd remind + người + to V0).
 
-### Nhắc lại quy tắc
-| Ý tiếng Việt | ❌ Sai | ✅ Đúng |
-|---|---|---|
-| Lẽ ra nên | I must have called her. | I **should have** called her. |
-| Chắc hẳn đã | She should have been tired. | She **must have** been tired. |
-| Đã không cần | I can't have cooked. | I **didn't have to** cook. |
-| Chủ ngữ số ít | He have / The car have | He **has** / **had** |
-| Kể chuyện đã qua | she remind me... I'm tired | she **reminded** me... I **was** tired |
-| Để làm gì | to buying | **to buy** |
-| Để ... không | to she doesn't forget | **so that** she doesn't forget |
-| Mất bao lâu | I took 2 hours fix it. | **It took me** 2 hours **to fix** it. |
+## ĐANG CHỜ QUYẾT ĐỊNH (dừng session 2026-12-02)
+Người học chưa chọn hướng tiếp theo:
+1. Kết thúc Ngày 1, sang Ngày 2 - Articles; từ nay đề dịch thêm 1 dòng gợi ý khuôn động từ (vd nhắc = remind + người + to V0). [Claude đề xuất]
+2. Luyện lại vòng 2 Ngày 1 (đề dịch ngắn có gợi ý khuôn câu).
+3. Chèn một buổi ngắn về khung câu trước Ngày 2.
 
-**Câu 1.** Tối qua mình thức đến 2 giờ sáng xem phim, nên sáng nay rất mệt. *Lẽ ra mình nên đi ngủ sớm hơn.*
-- A. I must have gone to bed earlier.
-- B. I should have gone to bed earlier.
-
-a) Câu nào đúng ý? Giải thích. b) Câu còn lại nghĩa là gì?
-
-**Câu 2.** Hôm qua là ngày nghỉ lễ, *nên tôi không cần đặt báo thức.*
-- A. Yesterday was a holiday, so I can't have set an alarm.
-- B. Yesterday was a holiday, so I didn't have to set an alarm.
-
-a) Chọn câu đúng, giải thích. b) Câu sai thực ra nghĩa là gì?
-
-**Câu 3.** Tìm và sửa 3 lỗi, giải thích:
-> Last Saturday my sister go to the supermarket to buying some fruit, but she have forgotten her wallet at home.
-
-**Câu 4.** Tìm và sửa 4 lỗi, giải thích:
-> Last weekend my father repaired old bike in the garage. It take him nearly two hours to fixing it, so he is very tired in the evening.
-
-**Câu 5.** Viết câu tiếng Anh (giữ thì quá khứ khi kể chuyện đã qua):
-- a) Bạn lỡ xe buýt sáng nay vì ra khỏi nhà muộn. Nói bạn **lẽ ra nên** ra khỏi nhà sớm hơn.
-- b) Hôm qua trời mưa to nên bạn **không cần** tưới cây.
-- c) Tối qua bạn đặt hai cái báo thức **để không** ngủ quên.
-- d) Tuần trước bạn mất khoảng ba tiếng để dọn phòng. Dùng "It took me ...".
-
-**Câu 6.** Dịch đoạn văn (dịch đủ cả *gần, rất, sớm hơn, vẫn chưa, trước, đúng giờ*):
-1. Chủ nhật tuần trước, tôi đưa mẹ đến bệnh viện để khám mắt, nhưng chúng tôi phải chờ gần hai tiếng vì mẹ không đặt lịch trước.
-2. Bác sĩ nói mẹ chỉ có một vấn đề nhỏ ở mắt trái, nên mẹ không cần ở lại bệnh viện.
-3. Đường về rất đông, chúng tôi mất gần một tiếng mới về đến nhà, và lúc đó bố vẫn chưa ăn tối.
-4. Lẽ ra tôi nên đặt lịch sớm hơn, và từ nay tôi sẽ nhắc mẹ uống thuốc đúng giờ để mắt mẹ không bị nặng hơn.
-
-*Từ vựng:* khám mắt = have an eye check-up · đặt lịch = make an appointment · uống thuốc = take medicine · mắt trái = left eye
+Ghi nhớ khung câu đã giảng: mỗi vế 1 động từ chính ("ai làm gì?"); động từ chính quyết định khuôn sau (remind/tell/ask + người + to V0; take + người + to + nơi; It took + người + thời gian + to V0; had to/didn't have to + V0); nối vế bằng and/but/so/because, mỗi vế có S + V riêng.
