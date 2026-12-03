@@ -36,3 +36,13 @@ Reviewer tự thêm từ mới. Động từ bất quy tắc ghi dạng V1 - V2 
 | umbrella | /ʌmˈbrɛlə/ | cái ô | I should have reminded him to bring an umbrella. | Ngày 1 |
 | go to bed | /ɡoʊ tə bɛd/ | đi ngủ | My mom told me to go to bed early. | Ngày 1 |
 | get to work | /ɡɛt tə wɝːk/ | đến chỗ làm | It took me 40 minutes to get to work. | Ngày 1 |
+| make - made - made (+ người + V0) | /meɪk/ | bắt (ép) ai làm gì | My mom made me stay at home. | Ngày 1 |
+| help + người + V0 | /hɛlp/ | giúp ai làm gì | I had to help my younger brother fix his bike. | Ngày 1 |
+| be sick | /bi sɪk/ | bị ốm | I left early because I was sick. | Ngày 1 |
+| younger brother | /ˈjʌŋɡɚ ˈbrʌðɚ/ | em trai | My younger brother has an old bike. | Ngày 1 |
+| rain heavily | /reɪn ˈhɛvəli/ | mưa to | It rained very heavily last night. | Ngày 1 |
+| window | /ˈwɪndoʊ/ | cửa sổ | She reminded me to close all the windows. | Ngày 1 |
+| bring - brought - brought | /brɪŋ/ | mang theo | Mom reminded him to bring his raincoat. | Ngày 1 |
+| raincoat | /ˈreɪnkoʊt/ | áo mưa | Don't forget your raincoat. | Ngày 1 |
+| wash the dishes | /wɑːʃ ðə ˈdɪʃɪz/ | rửa bát | My sister made me wash all the dishes. | Ngày 1 |
+| advise (V) / advice (N) | /ədˈvaɪz/ - /ədˈvaɪs/ | khuyên (động từ) / lời khuyên (danh từ) | The doctor advised him to drink more water. | Ngày 1 |
