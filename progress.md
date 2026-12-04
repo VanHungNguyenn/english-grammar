@@ -10,7 +10,7 @@ Nguồn sự thật để `/daily` biết hôm nay là ngày mấy.
 | Ngày | Chủ điểm | Loại | Trạng thái | Ghi chú |
 |---|---|---|---|---|
 | 1 | Modal Verbs | thường | xong | Điểm: 3.75/10 (P1 4.5, P2 3); luyện lại P2: chưa đạt (~5.5). Chèn buổi KHUNG CÂU: 5/10, luyện lại vòng 1 3/10, vòng 2 7.5/10 đạt. Chú ý: không cần (quá khứ) = didn't have to (không phải can't have V3); nhắc = remind, khuyên = advise (advice là danh từ) |
-| 2 | Parts of Speech + Subject-Verb Agreement | thường | đang học | Đề dịch có thêm gợi ý khuôn động từ; warmup xong (đã chữa). Bài giảng đã gửi nhưng người học chưa kịp học (2026-12-03): lần sau giảng lại bài (bước 2) rồi sang bài luyện Phần 1 |
+| 2 | Parts of Speech + Subject-Verb Agreement | thường | xong | Điểm: 7.75/10 (P1 9.5, P2 6); luyện lại P2: vòng 1 5.5, vòng 2 8 đạt. Chú ý: "... nào cũng" = every + thời gian (không dịch also); bắt = make, không cần = don't have to, không được = mustn't |
 | 3 | Conjunctions | thường | chưa học | |
 | 4 | Gerunds & Infinitives | thường | chưa học | |
 | 5 | Articles | thường | chưa học | |
