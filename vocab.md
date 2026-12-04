@@ -46,3 +46,12 @@ Reviewer tự thêm từ mới. Động từ bất quy tắc ghi dạng V1 - V2 
 | raincoat | /ˈreɪnkoʊt/ | áo mưa | Don't forget your raincoat. | Ngày 1 |
 | wash the dishes | /wɑːʃ ðə ˈdɪʃɪz/ | rửa bát | My sister made me wash all the dishes. | Ngày 1 |
 | advise (V) / advice (N) | /ədˈvaɪz/ - /ədˈvaɪs/ | khuyên (động từ) / lời khuyên (danh từ) | The doctor advised him to drink more water. | Ngày 1 |
+| find - found - found | /faɪnd/ | tìm thấy, tìm ra | She helped him find the mistakes. | Ngày 2 |
+| understand - understood - understood | /ˌʌndɚˈstænd/ | hiểu | He didn't understand his report. | Ngày 2 |
+| pay - paid - paid | /peɪ/ | trả (tiền) | My company pays me every month. | Ngày 2 |
+| buy - bought - bought | /baɪ/ | mua | She bought a new laptop last week. | Ngày 2 |
+| teach - taught - taught | /tiːtʃ/ | dạy | My manager teaches me a lot. | Ngày 2 |
+| success (N) / succeed (V) / successful (Adj) / successfully (Adv) | /səkˈsɛs/ | thành công | The project was a great success. | Ngày 2 |
+| careful (Adj) / carefully (Adv) | /ˈkɛrfəl/ | cẩn thận | My manager checks email very carefully. | Ngày 2 |
+| figure | /ˈfɪɡjɚ/ | con số | She reminds us to check all the figures again. | Ngày 2 |
+| file | /faɪl/ | tập tài liệu, tệp | The files on my desk are very important. | Ngày 2 |
