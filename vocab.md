@@ -67,3 +67,24 @@ Reviewer tự thêm từ mới. Động từ bất quy tắc ghi dạng V1 - V2 
 | however | /haʊˈɛvɚ/ | tuy nhiên (trạng từ, không nối hai câu bằng dấu phẩy) | I should have checked it. However, I forgot. | Ngày 3 |
 | so that | /soʊ ðæt/ | để (chỉ mục đích) | I wrote the agenda so that the boss could read it. | Ngày 3 |
 | password | /ˈpæswɝːd/ | mật khẩu | Nobody knows the new password. | Ngày 3 |
+| data file | /ˈdeɪtə faɪl/ | tệp số liệu | Neither Nam nor I remembered the password of the data file. | Ngày 3 |
+| IT department | /ˌaɪˈtiː dɪˈpɑːrtmənt/ | phòng IT | I didn't have to call the IT department. | Ngày 3 |
+| luckily | /ˈlʌkəli/ | may là, may mắn thay | Luckily, Lan still remembered it. | Ngày 3 |
+| the whole team | /ðə hoʊl tiːm/ | cả nhóm | My boss lets the whole team leave early. | Ngày 3 |
+| be (ten minutes) late | /bi tɛn ˈmɪnɪts leɪt/ | đến muộn (mười phút) | I was only ten minutes late. | Ngày 3 |
+| in the evening | /ɪn ði ˈiːvnɪŋ/ | vào buổi tối | I don't drink coffee in the evening. | Ngày 3 |
+| one more hour | /wʌn mɔːr ˈaʊɚ/ | thêm một tiếng | I have to stay one more hour today. | Ngày 3 |
+| say - said - said | /seɪ/ | nói (nội dung gì) | She didn't say anything to me. | Ngày 3 |
+| meeting room | /ˈmiːtɪŋ ruːm/ | phòng họp | The whole team were sitting in the meeting room. | Ngày 3 |
+| print | /prɪnt/ | in (tài liệu) | I didn't have to print the report. | Ngày 3 |
+| leave + vật + at + nơi | /liːv/ | để quên cái gì ở đâu | They must have left their laptops at home. | Ngày 3 |
+| have time + to V0 | /hæv taɪm/ | có thời gian làm gì | Lan always has time to check the figures again. | Ngày 3 |
+| the next morning | /ðə nɛkst ˈmɔːrnɪŋ/ | sáng hôm sau | I go to bed early so that I don't wake up late the next morning. | Ngày 3 |
+| at the office | /æt ði ˈɑːfɪs/ | ở công ty, ở văn phòng | Last night I had to work two more hours at the office. | Ngày 3 |
+| director | /dəˈrɛktɚ/ | giám đốc | When we arrived, their director was already waiting for us. | Ngày 3 |
+| contract | /ˈkɑːntrækt/ | hợp đồng | Lan had already sent that contract to him. | Ngày 3 |
+| every time | /ˈɛvri taɪm/ | mỗi lần (+ hiện tại cho thói quen) | Every time we go to meet a client, we have to check our bags. | Ngày 3 |
+| go by motorbike (alone) | /ɡoʊ baɪ ˈmoʊtɚbaɪk əˈloʊn/ | đi xe máy (riêng, một mình) | Minh went by motorbike alone. | Ngày 3 |
+| alone | /əˈloʊn/ | một mình, riêng | She went to Hai Phong alone. | Ngày 3 |
+| leave the office (≠ leave the company) | /liːv ði ˈɑːfɪs/ | rời văn phòng (leave the company = nghỉ việc) | We left the office very early. | Ngày 3 |
+| arrive / get there | /əˈraɪv/ - /ɡɛt ðɛr/ | đến nơi | When we got there, the director was waiting for us. | Ngày 3 |
