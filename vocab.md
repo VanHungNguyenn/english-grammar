@@ -55,3 +55,15 @@ Reviewer tự thêm từ mới. Động từ bất quy tắc ghi dạng V1 - V2 
 | careful (Adj) / carefully (Adv) | /ˈkɛrfəl/ | cẩn thận | My manager checks email very carefully. | Ngày 2 |
 | figure | /ˈfɪɡjɚ/ | con số | She reminds us to check all the figures again. | Ngày 2 |
 | file | /faɪl/ | tập tài liệu, tệp | The files on my desk are very important. | Ngày 2 |
+| wake (up) - woke - woken | /weɪk/ | thức dậy; đánh thức | I woke up late this morning. | Ngày 3 |
+| feel - felt - felt | /fiːl/ | cảm thấy | I felt very tired after the meeting. | Ngày 3 |
+| keep - kept - kept | /kiːp/ | giữ | I should have kept the password in my phone. | Ngày 3 |
+| spend - spent - spent | /spɛnd/ | tiêu (tiền); dành (thời gian) | I spent two hours on the report. | Ngày 3 |
+| catch - caught - caught | /kætʃ/ | bắt (xe buýt, bóng); bắt kịp | She caught the bus at 7 a.m. | Ngày 3 |
+| both ... and | /boʊθ ... ænd/ | cả ... và ... (động từ số nhiều) | Both my manager and her assistant check the figures. | Ngày 3 |
+| neither ... nor | /ˈniːðɚ ... nɔːr/ | không ... cũng không (ĐT chia theo chủ ngữ gần nhất) | Neither my colleagues nor my boss knows the password. | Ngày 3 |
+| either ... or | /ˈiːðɚ ... ɔːr/ | hoặc ... hoặc (ĐT chia theo chủ ngữ gần nhất) | Either the files or the report is on my desk. | Ngày 3 |
+| although | /ɔːlˈðoʊ/ | mặc dù (không đi kèm but) | Although Nam was sick, he went to work. | Ngày 3 |
+| however | /haʊˈɛvɚ/ | tuy nhiên (trạng từ, không nối hai câu bằng dấu phẩy) | I should have checked it. However, I forgot. | Ngày 3 |
+| so that | /soʊ ðæt/ | để (chỉ mục đích) | I wrote the agenda so that the boss could read it. | Ngày 3 |
+| password | /ˈpæswɝːd/ | mật khẩu | Nobody knows the new password. | Ngày 3 |
