@@ -19,6 +19,12 @@ Lưu bài gần nhất (để người học bận vẫn xem lại được, m�
 - Khi tiếp tục một ngày `đang học`: đọc `bai-gan-nhat.md` và Ghi chú trong `progress.md`. Nếu có phần chữa chưa đọc thì cho xem trước, rồi giao lại đúng đề đã lưu (không ra đề mới), bỏ qua các bước đã xong.
 - Khi Ngày N chuyển sang `xong` thì xóa nội dung `bai-gan-nhat.md`.
 
+## 0. Đồng bộ bản mới nhất (luôn làm TRƯỚC mọi bước, kể cả khi tiếp tục bài)
+- Người học có thể học ở máy/tab khác, nên chạy `git fetch` rồi `git status -sb`.
+- Nếu `master` đang sau `origin/master`: `git pull --ff-only` trước khi đọc `progress.md` / `bai-gan-nhat.md`.
+- Nếu có thay đổi cục bộ chưa commit chặn việc pull, hoặc nhánh bị lệch (diverged): báo người học và DỪNG, không tự xóa thay đổi.
+- Chỉ sau khi đã khớp bản mới nhất mới sang bước 1.
+
 ## 1. Xác định Ngày N
 - Đọc `progress.md`. Nếu có `$ARGUMENTS` thì N = số đó; nếu không, N = dòng `đang học` đầu tiên, không có thì dòng `chưa học` đầu tiên.
 - Nếu có ngày khác N đang `đang học`: hỏi người học muốn tiếp tục ngày đó hay chuyển sang Ngày N, rồi DỪNG chờ trả lời.
