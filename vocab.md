@@ -88,3 +88,32 @@ Reviewer tự thêm từ mới. Động từ bất quy tắc ghi dạng V1 - V2 
 | alone | /əˈloʊn/ | một mình, riêng | She went to Hai Phong alone. | Ngày 3 |
 | leave the office (≠ leave the company) | /liːv ði ˈɑːfɪs/ | rời văn phòng (leave the company = nghỉ việc) | We left the office very early. | Ngày 3 |
 | arrive / get there | /əˈraɪv/ - /ɡɛt ðɛr/ | đến nơi | When we got there, the director was waiting for us. | Ngày 3 |
+| finish + V-ing | /ˈfɪnɪʃ/ | làm xong việc gì | I finished writing the report at 6 p.m. | Ngày 4 |
+| mind + V-ing | /maɪnd/ | ngại, phiền (làm gì) | I didn't mind staying late. | Ngày 4 |
+| decide + to V0 | /dɪˈsaɪd/ | quyết định làm gì | I decided to stay at the office two more hours. | Ngày 4 |
+| need + to V0 | /niːd/ | cần làm gì | I needed to finish the report. | Ngày 4 |
+| remember + V-ing / + to V0 | /rɪˈmɛmbɚ/ | nhớ đã làm (việc rồi) / nhớ phải làm (việc chưa làm) | I remember sending that email. Remember to send that email. | Ngày 4 |
+| stop + V-ing / + to V0 | /stɑːp/ | thôi hẳn không làm / dừng lại để làm | Nam stopped checking his phone. Nam stopped to check his phone. | Ngày 4 |
+| start + to V0 / V-ing | /stɑːrt/ | bắt đầu làm gì (hai khuôn cùng nghĩa) | Nam started to work / working here in 2024. | Ngày 4 |
+| be good at + V-ing | /bi ɡʊd æt/ | giỏi về việc gì | Minh is good at writing reports. | Ngày 4 |
+| forget + to V0 / + V-ing | /fɚˈɡɛt/ | quên phải làm (nên chưa làm) / quên là đã làm | I forgot to lock the door, so I had to go back home. | Ngày 4 |
+| advise + người + (not) to V0 | /ədˈvaɪz/ | khuyên ai (đừng) làm gì | She advised me not to drink coffee in the evening. | Ngày 4 |
+| turn off | /tɝːn ɔːf/ | tắt (máy, đèn) | I remember turning off my computer before I left. | Ngày 4 |
+| be still on | /bi stɪl ɑːn/ | vẫn còn bật | This morning it was still on. | Ngày 4 |
+| break down - broke down - broken down | /breɪk daʊn/ | (xe, máy) bị hỏng | Yesterday my motorbike broke down. | Ngày 4 |
+| put - put - put | /pʊt/ | để, đặt | I remember putting my keys on my desk. | Ngày 4 |
+| eat out (eat - ate - eaten) | /iːt aʊt/ | ăn ngoài (ở nhà hàng) | Yesterday my whole family ate out. | Ngày 4 |
+| be still open | /bi stɪl ˈoʊpən/ | vẫn còn mở | This morning one of the windows was still open. | Ngày 4 |
+| dinner (≠ lunch) | /ˈdɪnɚ/ - /lʌntʃ/ | bữa tối (lunch = bữa trưa) | My mom usually starts cooking dinner at 6 p.m. | Ngày 4 |
+| tell - told - told (+ người + to V0) | /tɛl/ | bảo, kể | My boss told the whole team to stay two more hours. | Ngày 4 |
+| meet - met - met | /miːt/ | gặp | The client wanted to meet the whole team on Friday. | Ngày 4 |
+| read - read - read | /riːd/ - /rɛd/ - /rɛd/ | đọc (V2, V3 viết giống nhưng đọc là /rɛd/) | I decided to read the contract one more time. | Ngày 4 |
+| think - thought - thought | /θɪŋk/ | nghĩ | I think the whole team should stop using their phones. | Ngày 4 |
+| sit - sat - sat | /sɪt/ | ngồi | The whole team sat in the meeting room. | Ngày 4 |
+| two more hours | /tuː mɔːr ˈaʊɚz/ | thêm hai tiếng (≠ over two hours = hơn hai tiếng) | My boss told us to stay two more hours. | Ngày 4 |
+| get home | /ɡɛt hoʊm/ | về đến nhà | When I got home at 10 p.m., my mom was still waiting. | Ngày 4 |
+| worried | /ˈwɝːid/ | lo lắng | She must have been very worried. | Ngày 4 |
+| text | /tɛkst/ | nhắn tin | She reminded me to text her. | Ngày 4 |
+| price | /praɪs/ | giá | They want to talk about the price. | Ngày 4 |
+| in person | /ɪn ˈpɝːsən/ | trực tiếp (gặp mặt) | Meeting clients in person is not easy. | Ngày 4 |
+| during | /ˈdʊrɪŋ/ | trong (suốt) | Stop using your phone during the meeting. | Ngày 4 |
