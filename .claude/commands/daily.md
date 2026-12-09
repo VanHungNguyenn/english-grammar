@@ -22,11 +22,13 @@ Lưu bài gần nhất (để người học bận vẫn xem lại được, m�
 ## 0. Đồng bộ bản mới nhất (luôn làm TRƯỚC mọi bước, kể cả khi tiếp tục bài)
 - Người học có thể học ở máy/tab khác, nên chạy `git fetch` rồi `git status -sb`.
 - Nếu `master` đang sau `origin/master`: `git pull --ff-only` trước khi đọc `progress.md` / `bai-gan-nhat.md`.
-- Nếu có thay đổi cục bộ chưa commit chặn việc pull, hoặc nhánh bị lệch (diverged): báo người học và DỪNG, không tự xóa thay đổi.
+- Nếu có thay đổi cục bộ chưa commit chặn việc pull: báo người học và DỪNG, không tự xóa thay đổi.
+- Nếu nhánh bị lệch (diverged), hoặc có nhánh `origin/session/*` chưa merge vào master (`git branch -r --no-merged master`): làm theo `/merge-session` (gọi subagent `merger`) để gộp, rồi mới đi tiếp.
 - Chỉ sau khi đã khớp bản mới nhất mới sang bước 1.
 
 ## 1. Xác định Ngày N
 - Đọc `progress.md`. Nếu có `$ARGUMENTS` thì N = số đó; nếu không, N = dòng `đang học` đầu tiên, không có thì dòng `chưa học` đầu tiên.
+- Học vượt (người học muốn học ngày sau khi ngày trước đang dở ở máy khác, chưa merge): KHÔNG sửa dòng của ngày đang dở (để merge không xung đột); chỉ sửa dòng ngày học vượt và ghi chú "học trước Ngày X". Ví dụ, đề và ôn chỉ dùng các ngày đã `xong` ở máy này.
 - Nếu có ngày khác N đang `đang học`: hỏi người học muốn tiếp tục ngày đó hay chuyển sang Ngày N, rồi DỪNG chờ trả lời.
 - Nếu Ngày N đã `xong`: hỏi có muốn học lại không, rồi DỪNG.
 - Cập nhật `progress.md`: Ngày N -> `đang học`. Báo: "Hôm nay: Ngày N - <chủ điểm>".
