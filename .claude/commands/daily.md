@@ -34,6 +34,7 @@ Lưu bài gần nhất (để người học bận vẫn xem lại được, m�
 - Cập nhật `progress.md`: Ngày N -> `đang học`. Báo: "Hôm nay: Ngày N - <chủ điểm>".
 
 ## 2. Khởi động (bước 1)
+- Chỉ khởi động khi buổi trước kết thúc ở một NGÀY LỊCH KHÁC (người học yêu cầu, 2026-12-09). Xem ngày của commit `Day <N-1>: ...` gần nhất (`git log -1 --format=%cs --grep='^Day '`) hoặc ngày trong tên nhánh `session/<YYYY-MM-DD>-...`; nếu trùng hôm nay thì bỏ qua bước này, báo một dòng, sang bước 3.
 - Gọi subagent `quizzer` với: Ngày N, chủ điểm, chế độ `warmup`.
 - Đưa câu hỏi cho người học, rồi **DỪNG chờ trả lời**.
 - Khi có trả lời: chữa nhanh ✅/❌ ngay ở luồng chính (ngắn gọn).
