@@ -14,7 +14,7 @@ Nguồn sự thật để `/daily` biết hôm nay là ngày mấy.
 | 3 | Conjunctions | thường | xong | Điểm: 5.9/10 (P1 7.5, P2 4.25); luyện lại P2: chưa đạt (vòng 1 3.5, vòng 2 3.75). Liên từ dùng đúng; chú ý: must have been + adj, didn't have to / mustn't + V0, thì khi kể chuyện (V2 / had V3 / was V-ing), be only X minutes late |
 | 4 | Gerunds & Infinitives | thường | xong | Điểm: 6.95/10 (P1 6.9, P2 7); luyện lại P1: đạt (vòng 1 5.3, vòng 2 7.0). Khuôn V-ing/to V0 dùng đúng khi dịch; chú ý: "tôi nhớ là đã..." = I remember + V-ing (không remembered / to V0), không cần (quá khứ) = didn't have to (không có didn't be), "thêm" = more, comma splice |
 | 5 | Articles | thường | chưa học | |
-| 6 | Ôn tuần 1 (Ngày 1-5) | đệm | chưa học | |
+| 6 | Ôn tuần 1 (Ngày 1-5) | đệm | xong | Học trước Ngày 5 (Ngày 5 học ở máy khác, chờ merge); bài luyện có Articles cơ bản. Điểm: 5.45/10 (P1 5.9, P2 5); luyện lại P1: chưa đạt (vòng 1 6.2, vòng 2 6.7); luyện lại P2: đạt (7.9). Chú ý: sở hữu my/our thay cho the; forget + to V0 (việc chưa làm); comma splice khi tìm lỗi; at home / went home |
 | 7 | Quantifiers | thường | chưa học | |
 | 8 | Prepositions | thường | chưa học | |
 | 9 | Comparisons | thường | chưa học | |

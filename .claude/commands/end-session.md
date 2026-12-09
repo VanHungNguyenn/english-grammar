@@ -14,8 +14,9 @@ Kết thúc session hiện tại. Ghi chú thêm: `$ARGUMENTS` (có thể trốn
 2. Tạo nhánh mới từ master: `session/<YYYY-MM-DD>-day-<N>` (N = ngày đang học trong `progress.md`; nếu tên đã tồn tại thì thêm `-2`, `-3`).
 3. `git add -A`, commit với message tiếng Anh ngắn tóm tắt buổi học (dòng đầu dạng `Day N: <việc chính>`, các dòng sau liệt kê thay đổi), kết thúc bằng dòng Co-Authored-By theo hướng dẫn attribution hiện hành.
 4. `git push -u origin <nhánh>`.
-5. `git checkout master`, `git merge --no-ff <nhánh>` (message mặc định), `git push origin master`.
-6. Nếu bước nào lỗi (xung đột, push bị từ chối): dừng, báo nguyên văn lỗi, không force push.
+5. `git checkout master`, `git fetch`, `git pull --ff-only` (lấy bài từ máy khác nếu có), rồi `git merge --no-ff <nhánh>` (message mặc định), `git push origin master`.
+6. Nếu pull không fast-forward được, merge bị xung đột, hoặc push master bị từ chối vì master trên origin đã có bài mới: KHÔNG force push. Nhánh session đã push ở bước 4 nên bài không mất. Gọi subagent `merger` (như `/merge-session`) để gộp `origin/master` và nhánh session vào master, rồi push master.
+7. Lỗi khác: dừng, báo nguyên văn lỗi.
 
 ## 3. Báo cáo
 Ngắn gọn bằng tiếng Việt: tên nhánh, mã commit, đã merge và push master chưa, và lần sau `/daily` sẽ tiếp tục từ bước nào.

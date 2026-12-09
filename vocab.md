@@ -117,3 +117,31 @@ Reviewer tự thêm từ mới. Động từ bất quy tắc ghi dạng V1 - V2 
 | price | /praɪs/ | giá | They want to talk about the price. | Ngày 4 |
 | in person | /ɪn ˈpɝːsən/ | trực tiếp (gặp mặt) | Meeting clients in person is not easy. | Ngày 4 |
 | during | /ˈdʊrɪŋ/ | trong (suốt) | Stop using your phone during the meeting. | Ngày 4 |
+| accountant | /əˈkaʊntənt/ | kế toán (người) | My sister is an accountant. | Ngày 6 |
+| engineer | /ˌɛndʒɪˈnɪr/ | kỹ sư | She is an engineer. | Ngày 6 |
+| assistant | /əˈsɪstənt/ | trợ lý | Both my boss and his assistant want to meet that client. | Ngày 6 |
+| mouse (máy tính) | /maʊs/ | chuột máy tính | I bought a new laptop and a mouse. | Ngày 6 |
+| borrow + vật + from + người | /ˈbɑːroʊ/ | mượn cái gì của ai | I had to borrow a laptop from Nam. | Ngày 6 |
+| lock | /lɑːk/ | khóa (cửa) | I forgot to lock the door, so I had to go back home. | Ngày 6 |
+| go to work / at work / at home (không có the) | /ɡoʊ tə wɝːk/ | đi làm / ở chỗ làm / ở nhà | She works at home on Fridays. | Ngày 6 |
+| customer | /ˈkʌstəmɚ/ | khách hàng (mua hàng; client = khách hàng dịch vụ) | Both my boss and his assistant want to meet that customer. | Ngày 6 |
+| be broken | /bi ˈbroʊkən/ | bị hỏng | I had to borrow a laptop from Nam because my laptop was broken. | Ngày 6 |
+| lamp | /læmp/ | đèn (bàn) | Yesterday I bought a new lamp. The lamp is very nice. | Ngày 6 |
+| every morning (≠ every day) | /ˈɛvri ˈmɔːrnɪŋ/ | sáng nào cũng (every day = ngày nào cũng) | They drink coffee every morning. | Ngày 6 |
+| air conditioner | /ˈɛr kənˌdɪʃənɚ/ | điều hòa | Ms Hoa forgot to turn off the air conditioner. | Ngày 6 |
+| key | /kiː/ | chìa khóa | His son forgot to bring his key. | Ngày 6 |
+| outside | /ˌaʊtˈsaɪd/ | ở ngoài (không thêm in) | He had to wait outside for an hour. | Ngày 6 |
+| reply | /rɪˈplaɪ/ | trả lời (email, tin nhắn) | My boss hasn't replied yet. | Ngày 6 |
+| make tea | /meɪk tiː/ | pha trà | Every morning, they make tea and drink it at home. | Ngày 6 |
+| sign a contract | /saɪn ə ˈkɑːntrækt/ | ký hợp đồng | My boss forgot to sign the contract. | Ngày 6 |
+| hold - held - held | /hoʊld/ | cầm, giữ; tổ chức (cuộc họp, sự kiện) | Last Monday, my company held an important meeting. | Ngày 6 |
+| lend - lent - lent (+ người + vật) | /lɛnd/ | cho (ai) mượn (≠ borrow = mượn của ai) | Ms Lan lent me her laptop. | Ngày 6 |
+| ride - rode - ridden | /raɪd/ | đi (xe máy, xe đạp), cưỡi | That morning I rode my motorbike to the office. | Ngày 6 |
+| fall - fell - fallen | /fɔːl/ | ngã, rơi | My phone fell on the floor. | Ngày 6 |
+| hear - heard - heard | /hɪr/ | nghe thấy | I didn't hear my alarm this morning. | Ngày 6 |
+| on the way | /ɑːn ðə weɪ/ | trên đường (đi) | My motorbike broke down on the way. | Ngày 6 |
+| the evening before | /ði ˈiːvnɪŋ bɪˈfɔːr/ | tối hôm trước (không có in) | I should have checked my motorbike the evening before. | Ngày 6 |
+| important | /ɪmˈpɔːrtənt/ | quan trọng | We had an important meeting with a new client. | Ngày 6 |
+| last - lasted - lasted | /læst/ | kéo dài (động từ có quy tắc) | The meeting lasted two more hours. | Ngày 6 |
+| café (coffee shop) | /kæˈfeɪ/ | quán cà phê | The client was already waiting for us in a café. | Ngày 6 |
+| wait for + người | /weɪt fɔːr/ | đợi ai (phải có for) | He was already waiting for us. | Ngày 6 |
