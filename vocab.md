@@ -145,3 +145,23 @@ Reviewer tự thêm từ mới. Động từ bất quy tắc ghi dạng V1 - V2 
 | last - lasted - lasted | /læst/ | kéo dài (động từ có quy tắc) | The meeting lasted two more hours. | Ngày 6 |
 | café (coffee shop) | /kæˈfeɪ/ | quán cà phê | The client was already waiting for us in a café. | Ngày 6 |
 | wait for + người | /weɪt fɔːr/ | đợi ai (phải có for) | He was already waiting for us. | Ngày 6 |
+| drink - drank - drunk | /drɪŋk/ | uống | How many cups of coffee have you drunk this morning? | Ngày 7 |
+| go - went - gone | /ɡoʊ/ | đi | All my colleagues have gone home. | Ngày 7 |
+| printer | /ˈprɪntɚ/ | máy in | There is a lot of paper in the printer. | Ngày 7 |
+| paper (không đếm được) | /ˈpeɪpɚ/ | giấy | There isn't much paper in the printer. | Ngày 7 |
+| fridge | /frɪdʒ/ | tủ lạnh | There isn't much milk in the fridge. | Ngày 7 |
+| a cup of coffee / cups of coffee | /ə kʌp əv ˈkɑːfi/ | một cốc cà phê / các cốc cà phê | I drink two cups of coffee every morning. | Ngày 7 |
+| page | /peɪdʒ/ | trang (sách, báo cáo) | She only read a few pages of my report. | Ngày 7 |
+| much / many | /mʌtʃ/ - /ˈmɛni/ | nhiều (much + không đếm được; many + đếm được số nhiều) | How many chairs are there? How much time do you have? | Ngày 7 |
+| a few / a little | /ə fjuː/ - /ə ˈlɪtəl/ | một vài / một ít (ý tích cực; a few + đếm được, a little + không đếm được) | Ms Lan gave me a little advice. | Ngày 7 |
+| few / little | /fjuː/ - /ˈlɪtəl/ | rất ít, hầu như không (ý tiêu cực) | Few colleagues came, so it was quite boring. | Ngày 7 |
+| none of + my/the + N | /nʌn əv/ | không ai / không cái nào trong số (không thêm not) | None of my colleagues worked at home yesterday. | Ngày 7 |
+| most of + my/the + N | /moʊst əv/ | phần lớn trong số | Most of my colleagues drink coffee every morning. | Ngày 7 |
+| homework (≠ work at home) | /ˈhoʊmwɝːk/ | bài tập về nhà (làm việc ở nhà = work at home) | My son does his homework after dinner. | Ngày 7 |
+| empty | /ˈɛmpti/ | trống, rỗng | The fridge was empty. There wasn't any food in it. | Ngày 7 |
+| fix | /fɪks/ | sửa (lỗi, đồ hỏng) | There were a few problems in the report, but I fixed all of them. | Ngày 7 |
+| go to the market | /ɡoʊ tə ðə ˈmɑːrkɪt/ | đi chợ | I had to go to the market after work. | Ngày 7 |
+| quiet | /ˈkwaɪət/ | yên tĩnh, vắng | The office is very quiet today. | Ngày 7 |
+| breakfast | /ˈbrɛkfəst/ | bữa sáng | I didn't have much time, so I didn't eat breakfast. | Ngày 7 |
+| after work | /ˈæftɚ wɝːk/ | sau giờ làm | I had to go to the market after work. | Ngày 7 |
+| very little / very few | /ˈvɛri ˈlɪtəl/ - /ˈvɛri fjuː/ | rất ít (little + không đếm được; few + đếm được) | There was very little food in the fridge. | Ngày 7 |
