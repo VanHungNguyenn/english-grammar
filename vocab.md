@@ -117,3 +117,24 @@ Reviewer tự thêm từ mới. Động từ bất quy tắc ghi dạng V1 - V2 
 | price | /praɪs/ | giá | They want to talk about the price. | Ngày 4 |
 | in person | /ɪn ˈpɝːsən/ | trực tiếp (gặp mặt) | Meeting clients in person is not easy. | Ngày 4 |
 | during | /ˈdʊrɪŋ/ | trong (suốt) | Stop using your phone during the meeting. | Ngày 4 |
+| accountant | /əˈkaʊntənt/ | kế toán | Minh is an accountant. | Ngày 5 |
+| engineer | /ˌɛndʒəˈnɪr/ | kỹ sư | My younger brother is a very good engineer. | Ngày 5 |
+| an hour | /ən ˈaʊɚ/ | một tiếng (h câm nên dùng an) | It took me an hour to finish the report. | Ngày 5 |
+| by bus | /baɪ bʌs/ | bằng xe buýt (by + phương tiện, không mạo từ) | He usually goes to work by bus. | Ngày 5 |
+| have breakfast / have lunch | /hæv ˈbrɛkfəst/ - /hæv lʌntʃ/ | ăn sáng / ăn trưa (bữa ăn không có mạo từ) | I usually have lunch at home. | Ngày 5 |
+| information | /ˌɪnfɚˈmeɪʃən/ | thông tin (không đếm được, không có an, không thêm -s) | She gave me some information about the new rule. | Ngày 5 |
+| a lot of work | /ə lɑːt əv wɝːk/ | rất nhiều việc (work không đếm được) | I had to stay late because I had a lot of work. | Ngày 5 |
+| task | /tæsk/ | nhiệm vụ, đầu việc (đếm được: a task, tasks) | I have three tasks to finish today. | Ngày 5 |
+| give - gave - given | /ɡɪv/ | cho, đưa | Ms Hoa gave me some very useful advice. | Ngày 5 |
+| lend - lent - lent (+ người + vật) | /lɛnd/ | cho ai mượn cái gì | She lent me her laptop. | Ngày 5 |
+| hear - heard - heard | /hɪr/ | nghe thấy | I heard the news yesterday. | Ngày 5 |
+| ride - rode - ridden | /raɪd/ | đi, cưỡi (xe máy, xe đạp) | He rode his motorbike to work. | Ngày 5 |
+| drink - drank - drunk | /drɪŋk/ | uống | I drank a cup of coffee this morning. | Ngày 5 |
+| a piece of advice | /ə piːs əv ədˈvaɪs/ | một lời khuyên (advice không đi trực tiếp với a) | She gave me a very useful piece of advice. | Ngày 5 |
+| customer | /ˈkʌstəmɚ/ | khách hàng (mua hàng; client = khách hàng dịch vụ) | A customer sent the director an email. | Ngày 5 |
+| private (≠ internal) | /ˈpraɪvət/ | riêng tư, cá nhân (internal = nội bộ) | Don't send internal documents to clients. | Ngày 5 |
+| happy (≠ fun) | /ˈhæpi/ - /fʌn/ | vui (cảm xúc của người); fun = vui, thú vị (sự việc: The trip was fun) | The director was very happy. | Ngày 5 |
+| reply to | /rɪˈplaɪ tuː/ | trả lời (email, tin nhắn) | He had already replied to my email. | Ngày 5 |
+| project | /ˈprɑːdʒɛkt/ | dự án | We started a new project with that client. | Ngày 5 |
+| two days later | /tuː deɪz ˈleɪtɚ/ | hai ngày sau (trong chuyện quá khứ, dùng V2) | Two days later, we started a new project. | Ngày 5 |
+| some more information | /sʌm mɔːr ˌɪnfɚˈmeɪʃən/ | thêm một ít thông tin | The new client needed some more information about the price. | Ngày 5 |

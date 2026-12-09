@@ -12,8 +12,8 @@ Nguồn sự thật để `/daily` biết hôm nay là ngày mấy.
 | 1 | Modal Verbs | thường | xong | Điểm: 3.75/10 (P1 4.5, P2 3); luyện lại P2: chưa đạt (~5.5). Chèn buổi KHUNG CÂU: 5/10, luyện lại vòng 1 3/10, vòng 2 7.5/10 đạt. Chú ý: không cần (quá khứ) = didn't have to (không phải can't have V3); nhắc = remind, khuyên = advise (advice là danh từ) |
 | 2 | Parts of Speech + Subject-Verb Agreement | thường | xong | Điểm: 7.75/10 (P1 9.5, P2 6); luyện lại P2: vòng 1 5.5, vòng 2 8 đạt. Chú ý: "... nào cũng" = every + thời gian (không dịch also); bắt = make, không cần = don't have to, không được = mustn't |
 | 3 | Conjunctions | thường | xong | Điểm: 5.9/10 (P1 7.5, P2 4.25); luyện lại P2: chưa đạt (vòng 1 3.5, vòng 2 3.75). Liên từ dùng đúng; chú ý: must have been + adj, didn't have to / mustn't + V0, thì khi kể chuyện (V2 / had V3 / was V-ing), be only X minutes late |
-| 4 | Gerunds & Infinitives | thường | xong | Điểm: 6.95/10 (P1 6.9, P2 7); luyện lại P1: đạt (vòng 1 5.3, vòng 2 7.0). Khuôn V-ing/to V0 dùng đúng khi dịch; chú ý: "tôi nhớ là đã..." = I remember + V-ing (không remembered / to V0), không cần (quá khứ) = didn't have to (không có didn't be), "thêm" = more, comma splice |
-| 5 | Articles | thường | chưa học | |
+| 4 | Gerunds & Infinitives | thường | xong | Điểm: 6.95/10 (P1 6.9, P2 7); luyện lại P1: đạt (vòng 1 5.3, vòng 2 7.0); đã ôn đạt Ngày 5. Khuôn V-ing/to V0 dùng đúng khi dịch; chú ý: "tôi nhớ là đã..." = I remember + V-ing (không remembered / to V0), không cần (quá khứ) = didn't have to (không có didn't be), "thêm" = more, comma splice |
+| 5 | Articles | thường | đang học | warmup xong, học bài xong; Phần 1 đã chữa (7.8, đạt); Phần 2 đã chữa (5, cần luyện thêm); luyện lại vòng 1 P2: 5.25 chưa đạt; đang chờ người học chọn làm luyện lại vòng 2 P2 (đề trong bai-gan-nhat.md, chữa từng câu) hay bỏ qua để kết thúc Ngày 5 |
 | 6 | Ôn tuần 1 (Ngày 1-5) | đệm | chưa học | |
 | 7 | Quantifiers | thường | chưa học | |
 | 8 | Prepositions | thường | chưa học | |

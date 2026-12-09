@@ -9,12 +9,14 @@ Bạn là luồng chính: mọi bước chờ người học do bạn làm; suba
 Quy tắc trình bày (áp dụng cho mọi bước):
 - Giao bài **từng phần một**, không dồn 2-3 phần trong một tin nhắn. Chữa xong phần này mới giao phần tiếp.
 - Khi chữa, mỗi câu phải kèm **đề gốc ngay phía trên** (trích nguyên văn), rồi bài làm của người học, rồi ✅/❌ + giải thích.
+- Bài dịch đoạn văn (Phần 2 và bài luyện lại Phần 2) chữa **từng câu một** (người học yêu cầu, 2026-12-09): giao cả đoạn để người học thấy mạch chuyện, người học gửi từng câu; mỗi câu chữa ngay ở luồng chính (đề gốc, bài làm, phần đúng ✅, phần sai ❌ + bản sửa), rồi **in luôn đề câu tiếp theo** ở cuối tin nhắn, kèm một dòng "Ngữ cảnh" nhắc mốc thời gian của chuyện và người/vật đã xuất hiện ở các câu trước (để người học nhớ đây là một mạch chuyện: giữ thì, nhắc lại thì dùng the). Hết đoạn mới gọi `reviewer` với toàn bộ đề + bài làm để chấm điểm, kết luận và cập nhật `mistakes.md` / `vocab.md`; khi đó chỉ trình bày điểm, kết luận, bản hoàn chỉnh và lỗi lặp lại, không chữa lại từng câu.
 
 Lưu bài gần nhất (để người học bận vẫn xem lại được, mở tab mới vẫn học tiếp được):
 - Chỉ dùng MỘT file `bai-gan-nhat.md`, ghi đè mỗi lần, không lưu lịch sử.
 - Khi **chữa xong** một phần: ghi kết quả chữa đầy đủ (đề gốc, bài làm, ✅/❌ + giải thích, bản sửa, điểm, kết luận) vào file.
 - Khi **giao đề**: ghi nguyên văn đề vào file, đánh dấu `- CHƯA LÀM`.
 - Khi người học đã đọc phần chữa (gửi bài tiếp theo, hoặc nói đã xem): xóa phần chữa đó khỏi file, chỉ giữ đề đang chờ làm (nếu có).
+- Khi chữa từng câu bài dịch: ghi dần bài làm từng câu (kèm bản sửa) vào file dưới đề, để mở tab mới vẫn làm tiếp đúng câu đang dở.
 - Ghi tiến độ dở dang vào cột Ghi chú của `progress.md` (vd "đang chờ luyện lại lần 1 Phần 2").
 - Khi tiếp tục một ngày `đang học`: đọc `bai-gan-nhat.md` và Ghi chú trong `progress.md`. Nếu có phần chữa chưa đọc thì cho xem trước, rồi giao lại đúng đề đã lưu (không ra đề mới), bỏ qua các bước đã xong.
 - Khi Ngày N chuyển sang `xong` thì xóa nội dung `bai-gan-nhat.md`.
