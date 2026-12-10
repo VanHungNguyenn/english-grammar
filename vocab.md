@@ -213,4 +213,15 @@ Reviewer tự thêm từ mới. Động từ bất quy tắc ghi dạng V1 - V2 
 | be born (in + năm / nơi; on + ngày) | /bi bɔːrn/ | được sinh ra | My grandpa was born in 1958. | Ngày 8 |
 | thanks for + V-ing | /θæŋks fɔːr/ | cảm ơn vì đã làm gì (sau giới từ dùng V-ing) | Thanks for lending me your umbrella yesterday. | Ngày 8 |
 | listen to | /ˈlɪsən tuː/ | nghe (cái gì, ai: phải có to) | My mom listens to the radio every morning. | Ngày 8 |
+| flight (N) ≠ fly (V) | /flaɪt/ | chuyến bay (danh từ); bay = fly - flew - flown | Our flight was at 7 a.m., so we flew to Phu Quoc early. | Ngày 8 |
+| arrive at + nơi cụ thể | /əˈraɪv æt/ | đến (khách sạn, nhà ga...), không dùng arrive to | We arrived at the hotel at 11. | Ngày 8 |
+| the sea (≠ beach) | /ðə siː/ | biển (nước biển); beach = bãi biển | My younger brother swam in the sea for two hours. | Ngày 8 |
+| sand / on the sand | /sænd/ | cát / trên cát | I only sat on the sand and listened to music. | Ngày 8 |
+| night market | /naɪt ˈmɑːrkɪt/ | chợ đêm | There were a lot of people at the night market. | Ngày 8 |
+| look at (≠ watch) | /lʊk æt/ | nhìn, xem (ảnh, vật đứng yên); watch = xem video, phim | My father looks at those photos on his phone. | Ngày 8 |
+| photo | /ˈfoʊtoʊ/ | bức ảnh | He looks at those photos every Sunday morning. | Ngày 8 |
+| on + phone / screen | /ɑːn foʊn/ | trên điện thoại, trên màn hình | I read the news on my phone. | Ngày 8 |
+| go back there | /ɡoʊ bæk ðɛr/ | quay lại đó (there không có to) | My family has never gone back there. | Ngày 8 |
+| these days | /ðiːz deɪz/ | dạo này (+ hiện tại đơn) | My parents are very busy at work these days. | Ngày 8 |
+| on + ngày (on June 15) | /ɑːn/ | vào ngày (cụ thể) | He wants to go back there on June 15 next year. | Ngày 8 |
 | here (không có in) | /hɪr/ | ở đây | I have never worked at a coffee shop, but here there are quite a lot of quiet seats. | Ngày 7 |
