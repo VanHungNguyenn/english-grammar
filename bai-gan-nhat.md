@@ -1,16 +1,16 @@
-# Ngày 8 - Prepositions: đã chữa Phần 1 (7.5/10) - Đạt
-C1 4/5 (1e at -> in a small village); C2 5/5; C3 2/5 (b lent -> lending; c was waiting -> waited; d listen -> listens); C4 5/5; C5 1.5/3:
-5a. Tối nay mẹ tôi phải ở lại chỗ làm thêm một tiếng. - Bài làm: Tonight, my mom had to stay at work one more hour. ❌ tối nay chưa qua -> Tonight, my mom has to stay at work one more hour.
-5b. ✅ On the way home, I bought a little bread for my younger brother.
-5c. Chị Lan đang họp, nên chị ấy vẫn chưa trả lời tin nhắn của tôi. - Bài làm: Ms Lan is meeting, so she has replied to my message. ❌ -> Ms Lan is in a meeting, so she hasn't replied to my message yet.
+# Ngày 8 - Prepositions: đã chấm Phần 2 - 4/10 - Cần luyện thêm
+Bản hoàn chỉnh: Last July, my family flew to Phu Quoc on Saturday morning and arrived at the hotel at 11. In the afternoon, my younger brother swam in the sea for two hours, but I only sat on the sand and listened to music. That night, there were a lot of people at the night market, so we had to wait for an empty table for about 20 minutes. Now, every Sunday morning, my father looks at those images again on his phone. My family have never gone back there, because my parents are very busy at work these days. My younger brother is very good at swimming, so he wants to go back there on June 15 next year.
+Lỗi lặp lại: chia động từ ngôi 3 số ít (my father watch, he want); giới từ nơi chốn (in sand, in his phone, go back that); dịch thiếu nghĩa (sáng, khoảng).
 
 ---
-# Phần 2: Dịch đoạn văn Việt -> Anh - CHƯA LÀM
-1. Tháng Bảy năm ngoái, cả nhà tôi đã bay ra Phú Quốc vào sáng thứ Bảy và đến khách sạn lúc 11 giờ.
-2. Buổi chiều, em trai tôi đã bơi ở biển hai tiếng, nhưng tôi chỉ ngồi trên cát và nghe nhạc.
-3. Tối hôm đó có rất nhiều người ở chợ đêm, nên chúng tôi đã phải đợi một cái bàn trống khoảng 20 phút.
-4. Bây giờ, sáng Chủ nhật nào bố tôi cũng xem lại những bức ảnh đó trên điện thoại của bố.
-5. Cả nhà tôi chưa quay lại đó lần nào, vì dạo này bố mẹ tôi rất bận ở chỗ làm.
-6. Em trai tôi rất giỏi bơi, nên nó muốn quay lại đó vào ngày 15 tháng Sáu năm sau.
-Từ vựng: Phú Quốc = Phu Quoc; chợ đêm = night market; cát = sand; bàn trống = empty table; bức ảnh = photo; quay lại (một nơi) = go back.
-Động từ mới: fly-flew-flown /flaɪ/ bay; swim-swam-swum /swɪm/ bơi; sleep-slept-slept /sliːp/ ngủ; wear-wore-worn /wɛr/ mặc, đội, đeo; come-came-come /kʌm/ đến
+# Luyện lại Phần 2 (vòng 1) - CHƯA LÀM (gửi từng câu, chữa từng câu)
+1. Tháng Ba năm nay, tôi đã đi Đà Nẵng ba ngày để gặp một khách hàng mới.
+2. Tôi đến sân bay Đà Nẵng vào ngày 20 tháng Ba lúc 7 giờ sáng, rồi phải đợi taxi khoảng 30 phút.
+3. Khi tôi đến văn phòng của khách hàng, chị ấy đã ngồi đợi tôi ở phòng họp rồi, và bản hợp đồng đã ở trên bàn.
+4. Chúng tôi đã nói chuyện về dự án đó hai tiếng, rồi tôi xem một video thú vị về sản phẩm của họ trên laptop của chị ấy.
+5. Bây giờ khách hàng đó muốn tôi quay lại đó vào tháng Sáu, nhưng dạo này sếp tôi rất bận, nên anh ấy vẫn chưa đọc bản hợp đồng.
+6. Tối nào tôi cũng về nhà lúc khoảng 7 giờ và kiểm tra email của chị ấy trên điện thoại.
+Từ vựng: sân bay = airport; khách hàng = client; văn phòng = office; phòng họp = meeting room; bản hợp đồng = contract; dự án = project; sản phẩm = product; thú vị = interesting; muốn ai làm gì = want + người + to V0.
+
+Bài làm từng câu (hết đoạn mới gọi reviewer chấm điểm):
+1. - CHƯA LÀM
