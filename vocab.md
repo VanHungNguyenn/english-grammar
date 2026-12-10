@@ -200,4 +200,17 @@ Reviewer tự thêm từ mới. Động từ bất quy tắc ghi dạng V1 - V2 
 | call back | /kɔːl bæk/ | gọi lại | They haven't called back yet. | Ngày 7 |
 | seat | /siːt/ | chỗ ngồi | There are quite a lot of quiet seats here. | Ngày 7 |
 | socket | /ˈsɑːkɪt/ | ổ cắm điện | All the tables have sockets. | Ngày 7 |
+| fly - flew - flown | /flaɪ/ | bay, đi máy bay | We flew to Phu Quoc last July. | Ngày 8 |
+| swim - swam - swum | /swɪm/ | bơi | My younger brother swam in the sea for two hours. | Ngày 8 |
+| sleep - slept - slept | /sliːp/ | ngủ | My cat always sleeps on my laptop keyboard. | Ngày 8 |
+| wear - wore - worn | /wɛr/ | mặc, đội, đeo | She wore a red dress to the party. | Ngày 8 |
+| come - came - come | /kʌm/ | đến | My grandparents came to our house on Sunday. | Ngày 8 |
+| be in a meeting | /bi ɪn ə ˈmiːtɪŋ/ | đang họp (≠ be meeting + người = đang gặp ai) | Ms Lan is in a meeting, so she hasn't replied to my message yet. | Ngày 8 |
+| message | /ˈmɛsɪdʒ/ | tin nhắn | She hasn't replied to my message yet. | Ngày 8 |
+| barbecue | /ˈbɑːrbɪkjuː/ | tiệc nướng | We had a barbecue on Saturday evening. | Ngày 8 |
+| pancake | /ˈpænkeɪk/ | bánh kếp | My sister is good at making pancakes. | Ngày 8 |
+| village | /ˈvɪlɪdʒ/ | làng (dùng in a village) | My grandpa was born in a small village in Nam Dinh. | Ngày 8 |
+| be born (in + năm / nơi; on + ngày) | /bi bɔːrn/ | được sinh ra | My grandpa was born in 1958. | Ngày 8 |
+| thanks for + V-ing | /θæŋks fɔːr/ | cảm ơn vì đã làm gì (sau giới từ dùng V-ing) | Thanks for lending me your umbrella yesterday. | Ngày 8 |
+| listen to | /ˈlɪsən tuː/ | nghe (cái gì, ai: phải có to) | My mom listens to the radio every morning. | Ngày 8 |
 | here (không có in) | /hɪr/ | ở đây | I have never worked at a coffee shop, but here there are quite a lot of quiet seats. | Ngày 7 |
