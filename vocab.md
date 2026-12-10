@@ -117,14 +117,32 @@ Reviewer tự thêm từ mới. Động từ bất quy tắc ghi dạng V1 - V2 
 | price | /praɪs/ | giá | They want to talk about the price. | Ngày 4 |
 | in person | /ɪn ˈpɝːsən/ | trực tiếp (gặp mặt) | Meeting clients in person is not easy. | Ngày 4 |
 | during | /ˈdʊrɪŋ/ | trong (suốt) | Stop using your phone during the meeting. | Ngày 4 |
-| accountant | /əˈkaʊntənt/ | kế toán (người) | My sister is an accountant. | Ngày 6 |
-| engineer | /ˌɛndʒɪˈnɪr/ | kỹ sư | She is an engineer. | Ngày 6 |
+| accountant | /əˈkaʊntənt/ | kế toán | Minh is an accountant. | Ngày 5 |
+| engineer | /ˌɛndʒəˈnɪr/ | kỹ sư | My younger brother is a very good engineer. | Ngày 5 |
+| an hour | /ən ˈaʊɚ/ | một tiếng (h câm nên dùng an) | It took me an hour to finish the report. | Ngày 5 |
+| by bus | /baɪ bʌs/ | bằng xe buýt (by + phương tiện, không mạo từ) | He usually goes to work by bus. | Ngày 5 |
+| have breakfast / have lunch | /hæv ˈbrɛkfəst/ - /hæv lʌntʃ/ | ăn sáng / ăn trưa (bữa ăn không có mạo từ) | I usually have lunch at home. | Ngày 5 |
+| information | /ˌɪnfɚˈmeɪʃən/ | thông tin (không đếm được, không có an, không thêm -s) | She gave me some information about the new rule. | Ngày 5 |
+| a lot of work | /ə lɑːt əv wɝːk/ | rất nhiều việc (work không đếm được) | I had to stay late because I had a lot of work. | Ngày 5 |
+| task | /tæsk/ | nhiệm vụ, đầu việc (đếm được: a task, tasks) | I have three tasks to finish today. | Ngày 5 |
+| give - gave - given | /ɡɪv/ | cho, đưa | Ms Hoa gave me some very useful advice. | Ngày 5 |
+| lend - lent - lent (+ người + vật) | /lɛnd/ | cho ai mượn cái gì | She lent me her laptop. | Ngày 5 |
+| hear - heard - heard | /hɪr/ | nghe thấy | I heard the news yesterday. | Ngày 5 |
+| ride - rode - ridden | /raɪd/ | đi, cưỡi (xe máy, xe đạp) | He rode his motorbike to work. | Ngày 5 |
+| drink - drank - drunk | /drɪŋk/ | uống | I drank a cup of coffee this morning. | Ngày 5 |
+| a piece of advice | /ə piːs əv ədˈvaɪs/ | một lời khuyên (advice không đi trực tiếp với a) | She gave me a very useful piece of advice. | Ngày 5 |
+| customer | /ˈkʌstəmɚ/ | khách hàng (mua hàng; client = khách hàng dịch vụ) | A customer sent the director an email. | Ngày 5 |
+| private (≠ internal) | /ˈpraɪvət/ | riêng tư, cá nhân (internal = nội bộ) | Don't send internal documents to clients. | Ngày 5 |
+| happy (≠ fun) | /ˈhæpi/ - /fʌn/ | vui (cảm xúc của người); fun = vui, thú vị (sự việc: The trip was fun) | The director was very happy. | Ngày 5 |
+| reply to | /rɪˈplaɪ tuː/ | trả lời (email, tin nhắn) | He had already replied to my email. | Ngày 5 |
+| project | /ˈprɑːdʒɛkt/ | dự án | We started a new project with that client. | Ngày 5 |
+| two days later | /tuː deɪz ˈleɪtɚ/ | hai ngày sau (trong chuyện quá khứ, dùng V2) | Two days later, we started a new project. | Ngày 5 |
+| some more information | /sʌm mɔːr ˌɪnfɚˈmeɪʃən/ | thêm một ít thông tin | The new client needed some more information about the price. | Ngày 5 |
 | assistant | /əˈsɪstənt/ | trợ lý | Both my boss and his assistant want to meet that client. | Ngày 6 |
 | mouse (máy tính) | /maʊs/ | chuột máy tính | I bought a new laptop and a mouse. | Ngày 6 |
 | borrow + vật + from + người | /ˈbɑːroʊ/ | mượn cái gì của ai | I had to borrow a laptop from Nam. | Ngày 6 |
 | lock | /lɑːk/ | khóa (cửa) | I forgot to lock the door, so I had to go back home. | Ngày 6 |
 | go to work / at work / at home (không có the) | /ɡoʊ tə wɝːk/ | đi làm / ở chỗ làm / ở nhà | She works at home on Fridays. | Ngày 6 |
-| customer | /ˈkʌstəmɚ/ | khách hàng (mua hàng; client = khách hàng dịch vụ) | Both my boss and his assistant want to meet that customer. | Ngày 6 |
 | be broken | /bi ˈbroʊkən/ | bị hỏng | I had to borrow a laptop from Nam because my laptop was broken. | Ngày 6 |
 | lamp | /læmp/ | đèn (bàn) | Yesterday I bought a new lamp. The lamp is very nice. | Ngày 6 |
 | every morning (≠ every day) | /ˈɛvri ˈmɔːrnɪŋ/ | sáng nào cũng (every day = ngày nào cũng) | They drink coffee every morning. | Ngày 6 |
@@ -135,17 +153,13 @@ Reviewer tự thêm từ mới. Động từ bất quy tắc ghi dạng V1 - V2 
 | make tea | /meɪk tiː/ | pha trà | Every morning, they make tea and drink it at home. | Ngày 6 |
 | sign a contract | /saɪn ə ˈkɑːntrækt/ | ký hợp đồng | My boss forgot to sign the contract. | Ngày 6 |
 | hold - held - held | /hoʊld/ | cầm, giữ; tổ chức (cuộc họp, sự kiện) | Last Monday, my company held an important meeting. | Ngày 6 |
-| lend - lent - lent (+ người + vật) | /lɛnd/ | cho (ai) mượn (≠ borrow = mượn của ai) | Ms Lan lent me her laptop. | Ngày 6 |
-| ride - rode - ridden | /raɪd/ | đi (xe máy, xe đạp), cưỡi | That morning I rode my motorbike to the office. | Ngày 6 |
 | fall - fell - fallen | /fɔːl/ | ngã, rơi | My phone fell on the floor. | Ngày 6 |
-| hear - heard - heard | /hɪr/ | nghe thấy | I didn't hear my alarm this morning. | Ngày 6 |
 | on the way | /ɑːn ðə weɪ/ | trên đường (đi) | My motorbike broke down on the way. | Ngày 6 |
 | the evening before | /ði ˈiːvnɪŋ bɪˈfɔːr/ | tối hôm trước (không có in) | I should have checked my motorbike the evening before. | Ngày 6 |
 | important | /ɪmˈpɔːrtənt/ | quan trọng | We had an important meeting with a new client. | Ngày 6 |
 | last - lasted - lasted | /læst/ | kéo dài (động từ có quy tắc) | The meeting lasted two more hours. | Ngày 6 |
 | café (coffee shop) | /kæˈfeɪ/ | quán cà phê | The client was already waiting for us in a café. | Ngày 6 |
 | wait for + người | /weɪt fɔːr/ | đợi ai (phải có for) | He was already waiting for us. | Ngày 6 |
-| drink - drank - drunk | /drɪŋk/ | uống | How many cups of coffee have you drunk this morning? | Ngày 7 |
 | go - went - gone | /ɡoʊ/ | đi | All my colleagues have gone home. | Ngày 7 |
 | printer | /ˈprɪntɚ/ | máy in | There is a lot of paper in the printer. | Ngày 7 |
 | paper (không đếm được) | /ˈpeɪpɚ/ | giấy | There isn't much paper in the printer. | Ngày 7 |
