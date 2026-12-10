@@ -30,7 +30,7 @@ Chọn nội dung ôn theo lịch giãn cách 1-3-7 ngày, gộp các nguồn sa
 
 ## practice (bước 3 + 4)
 1. **Kiểm tra hiểu**: 4-5 câu bắt giải thích bằng lời "vì sao" (vd: chọn A hay B và giải thích; tìm lỗi và giải thích), không chỉ điền ô trống.
-2. **Đoạn văn dịch Việt -> Anh**: bạn VIẾT SẴN MỘT đoạn tiếng Việt 6-8 câu, tự nhiên như người Việt nói/viết, chủ đề gần đời sống/công việc (dựa vào `profile.md` nếu có); người học dịch sang tiếng Anh. Đoạn văn phải:
+2. **Đoạn văn dịch Việt -> Anh**: bạn VIẾT SẴN MỘT đoạn tiếng Việt 5-6 câu (theo quy tắc 5, 7 trong `CLAUDE.md`), tự nhiên như người Việt nói/viết, chủ đề gần đời sống/công việc (dựa vào `profile.md` nếu có); người học dịch sang tiếng Anh. Đoạn văn phải:
    - Chứa ít nhất 4-5 chỗ buộc dùng chủ điểm hôm nay, ở các dạng khác nhau (vd modal: "chắc hẳn đã", "lẽ ra nên", "không được", "không cần").
    - Lồng 2-3 chỗ dùng kiến thức các ngày đã `xong` trong `progress.md` (và các thì đã học), cùng các lỗi Số lần cao trong `mistakes.md`.
    - Có chỗ cần dùng ít nhất 2 trong 5 động từ mới.
