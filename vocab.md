@@ -179,3 +179,25 @@ Reviewer tự thêm từ mới. Động từ bất quy tắc ghi dạng V1 - V2 
 | breakfast | /ˈbrɛkfəst/ | bữa sáng | I didn't have much time, so I didn't eat breakfast. | Ngày 7 |
 | after work | /ˈæftɚ wɝːk/ | sau giờ làm | I had to go to the market after work. | Ngày 7 |
 | very little / very few | /ˈvɛri ˈlɪtəl/ - /ˈvɛri fjuː/ | rất ít (little + không đếm được; few + đếm được) | There was very little food in the fridge. | Ngày 7 |
+| get - got - gotten | /ɡɛt/ | lấy, nhận; get home = về đến nhà | I got home at 4:30 this afternoon. | Ngày 7 |
+| know - knew - known | /noʊ/ | biết | Nobody knew the new password. | Ngày 7 |
+| desk | /dɛsk/ | bàn làm việc | Most of my colleagues were already sitting at their desks. | Ngày 7 |
+| busy | /ˈbɪzi/ | bận | My boss must have been very busy. | Ngày 7 |
+| tonight (≠ this night) | /təˈnaɪt/ | tối nay | Tonight I only drank a little tea. | Ngày 7 |
+| quite a lot of | /kwaɪt ə lɑːt əv/ | khá nhiều | That contract had quite a lot of mistakes. | Ngày 7 |
+| borrow one from + người | /ˈbɑːroʊ wʌn frʌm/ | mượn một cái (thay cho danh từ đã nhắc) của ai | There weren't any pens, so I had to borrow one from Ms Lan. | Ngày 7 |
+| projector | /prəˈdʒɛktɚ/ | máy chiếu | The meeting room didn't have a projector. | Ngày 7 |
+| the room next door | /ðə ruːm nɛkst dɔːr/ | phòng bên cạnh | I had to borrow one from the room next door. | Ngày 7 |
+| know how to + V0 | /noʊ haʊ tə/ | biết (cách) làm gì | Neither Nam nor Minh knew how to use it. | Ngày 7 |
+| bread | /brɛd/ | bánh mì (không đếm được) | I only ate a little bread. | Ngày 7 |
+| still | /stɪl/ | vẫn (đứng trước động từ thường, sau be) | I was very tired, but I still had to read all those documents. | Ngày 7 |
+| recently | /ˈriːsəntli/ | dạo này, gần đây | Recently, my company has had quite a lot of new customers. | Ngày 7 |
+| stay late | /steɪ leɪt/ | ở lại muộn | Every week, the whole team has to stay late. | Ngày 7 |
+| coffee machine | /ˈkɑːfi məˈʃiːn/ | máy pha cà phê | The coffee machine at the office broke down again. | Ngày 7 |
+| kettle | /ˈkɛtəl/ | ấm đun nước | There wasn't a kettle in the kitchen. | Ngày 7 |
+| kitchen | /ˈkɪtʃən/ | nhà bếp | There weren't any kettles in the kitchen. | Ngày 7 |
+| repair shop | /rɪˈpɛr ʃɑːp/ | cửa hàng sửa chữa | Ms Mai has taken it to a repair shop. | Ngày 7 |
+| call back | /kɔːl bæk/ | gọi lại | They haven't called back yet. | Ngày 7 |
+| seat | /siːt/ | chỗ ngồi | There are quite a lot of quiet seats here. | Ngày 7 |
+| socket | /ˈsɑːkɪt/ | ổ cắm điện | All the tables have sockets. | Ngày 7 |
+| here (không có in) | /hɪr/ | ở đây | I have never worked at a coffee shop, but here there are quite a lot of quiet seats. | Ngày 7 |

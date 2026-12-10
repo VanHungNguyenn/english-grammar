@@ -15,7 +15,7 @@ Nguồn sự thật để `/daily` biết hôm nay là ngày mấy.
 | 4 | Gerunds & Infinitives | thường | xong | Điểm: 6.95/10 (P1 6.9, P2 7); luyện lại P1: đạt (vòng 1 5.3, vòng 2 7.0); đã ôn đạt Ngày 5. Khuôn V-ing/to V0 dùng đúng khi dịch; chú ý: "tôi nhớ là đã..." = I remember + V-ing (không remembered / to V0), không cần (quá khứ) = didn't have to (không có didn't be), "thêm" = more, comma splice |
 | 5 | Articles | thường | xong | Điểm: 6.4/10 (P1 7.8, P2 5); luyện lại P2: chưa đạt (vòng 1 5.25, bỏ vòng 2). Mạo từ dùng khá đúng; chú ý: giữ thì quá khứ suốt đoạn kể chuyện (cả "hôm sau / hai ngày sau"), the cho người/vật đã nhắc, dịch đủ chữ (rất, cũng, chị, nữa) |
 | 6 | Ôn tuần 1 (Ngày 1-5) | đệm | xong | Học trước Ngày 5 (Ngày 5 đã merge); bài luyện có Articles cơ bản. Điểm: 5.45/10 (P1 5.9, P2 5); luyện lại P1: chưa đạt (vòng 1 6.2, vòng 2 6.7); luyện lại P2: đạt (7.9). Chú ý: sở hữu my/our thay cho the; forget + to V0 (việc chưa làm); comma splice khi tìm lỗi; at home / went home |
-| 7 | Quantifiers | thường | đang học | học trước Ngày 5 (Ngày 5 đã merge); bỏ warmup (cùng ngày với Ngày 6); đã học bài; P1 5/10 cần luyện thêm; luyện lại P1: vòng 1 6.5, vòng 2 6.7 chưa đạt (hết 2 vòng); đang chờ bài Phần 2 |
+| 7 | Quantifiers | thường | xong | Học trước Ngày 5 (Ngày 5 đã merge); bỏ warmup. Điểm: 5.5/10 (P1 5, P2 6); luyện lại P1: chưa đạt (vòng 1 6.5, vòng 2 6.7); luyện lại P2: chưa đạt (vòng 1 6, vòng 2 6, đề trộn thì). Lượng từ dùng khá chắc; chú ý: "vẫn chưa" = haven't ... yet, "hôm nay đã" = have/has V3, khung câu "có" = there is/was (không it/buổi + have), dịch đủ chữ (khá, lại, vẫn, phải, yên tĩnh) |
 | 8 | Prepositions | thường | chưa học | |
 | 9 | Comparisons | thường | chưa học | |
 | 10 | Conditionals 0/1/2 | thường | chưa học | |
