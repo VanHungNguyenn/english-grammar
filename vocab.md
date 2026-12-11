@@ -224,4 +224,8 @@ Reviewer tự thêm từ mới. Động từ bất quy tắc ghi dạng V1 - V2 
 | go back there | /ɡoʊ bæk ðɛr/ | quay lại đó (there không có to) | My family has never gone back there. | Ngày 8 |
 | these days | /ðiːz deɪz/ | dạo này (+ hiện tại đơn) | My parents are very busy at work these days. | Ngày 8 |
 | on + ngày (on June 15) | /ɑːn/ | vào ngày (cụ thể) | He wants to go back there on June 15 next year. | Ngày 8 |
+| airport | /ˈɛrpɔːrt/ | sân bay | I arrived at Da Nang airport at 7 a.m. | Ngày 8 |
+| product | /ˈprɑːdʌkt/ | sản phẩm | I watched a video about their product. | Ngày 8 |
+| interesting | /ˈɪntrəstɪŋ/ | thú vị | It was an interesting video. | Ngày 8 |
+| about + số (khoảng) | /əˈbaʊt/ | khoảng (đứng trước số) | I had to wait for a taxi for about 30 minutes. | Ngày 8 |
 | here (không có in) | /hɪr/ | ở đây | I have never worked at a coffee shop, but here there are quite a lot of quiet seats. | Ngày 7 |
