@@ -16,7 +16,7 @@ Nguồn sự thật để `/daily` biết hôm nay là ngày mấy.
 | 5 | Articles | thường | xong | Điểm: 6.4/10 (P1 7.8, P2 5); luyện lại P2: chưa đạt (vòng 1 5.25, bỏ vòng 2). Mạo từ dùng khá đúng; chú ý: giữ thì quá khứ suốt đoạn kể chuyện (cả "hôm sau / hai ngày sau"), the cho người/vật đã nhắc, dịch đủ chữ (rất, cũng, chị, nữa) |
 | 6 | Ôn tuần 1 (Ngày 1-5) | đệm | xong | Học trước Ngày 5 (Ngày 5 đã merge); bài luyện có Articles cơ bản. Điểm: 5.45/10 (P1 5.9, P2 5); luyện lại P1: chưa đạt (vòng 1 6.2, vòng 2 6.7); luyện lại P2: đạt (7.9). Chú ý: sở hữu my/our thay cho the; forget + to V0 (việc chưa làm); comma splice khi tìm lỗi; at home / went home |
 | 7 | Quantifiers | thường | xong | Học trước Ngày 5 (Ngày 5 đã merge); bỏ warmup. Điểm: 5.5/10 (P1 5, P2 6); luyện lại P1: chưa đạt (vòng 1 6.5, vòng 2 6.7); luyện lại P2: chưa đạt (vòng 1 6, vòng 2 6, đề trộn thì). Lượng từ dùng khá chắc; chú ý: "vẫn chưa" = haven't ... yet, "hôm nay đã" = have/has V3, khung câu "có" = there is/was (không it/buổi + have), dịch đủ chữ (khá, lại, vẫn, phải, yên tĩnh) |
-| 8 | Prepositions | thường | đang học | bỏ warmup (cùng ngày với Ngày 7); đã học bài; P1 7.5/10 đạt; P2 4/10 cần luyện thêm; đang chờ luyện lại lần 1 Phần 2 (chữa từng câu, chờ câu 1) |
+| 8 | Prepositions | thường | xong | Điểm: 5.75/10 (P1 7.5, P2 4); luyện lại P2: đạt (vòng 1 7.5). Bỏ warmup (cùng ngày với Ngày 7). Giới từ thời gian / nơi chốn khá chắc; chú ý: for + khoảng thời gian, arrive at + nơi, "vẫn chưa" = hasn't V3 yet, dịch đủ chữ (khoảng, dạo này) |
 | 9 | Comparisons | thường | chưa học | |
 | 10 | Conditionals 0/1/2 | thường | chưa học | |
 | 11 | Passive voice | thường | chưa học | |
