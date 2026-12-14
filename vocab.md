@@ -229,3 +229,25 @@ Reviewer tự thêm từ mới. Động từ bất quy tắc ghi dạng V1 - V2 
 | interesting | /ˈɪntrəstɪŋ/ | thú vị | It was an interesting video. | Ngày 8 |
 | about + số (khoảng) | /əˈbaʊt/ | khoảng (đứng trước số) | I had to wait for a taxi for about 30 minutes. | Ngày 8 |
 | here (không có in) | /hɪr/ | ở đây | I have never worked at a coffee shop, but here there are quite a lot of quiet seats. | Ngày 7 |
+| glasses (luôn số nhiều) | /ˈɡlæsɪz/ | kính đeo mắt (đi với are / they / ones) | My mom's new glasses are much more expensive than her old ones. | Ngày 9 |
+| jeans (luôn số nhiều) | /dʒiːnz/ | quần bò (đi với are / they / ones) | These jeans are as comfortable as my old ones. | Ngày 9 |
+| light (adj) | /laɪt/ | nhẹ | They aren't as light as her old glasses. | Ngày 9 |
+| comfortable | /ˈkʌmftɚbəl/ | thoải mái, dễ chịu | These jeans are very comfortable. | Ngày 9 |
+| crowded | /ˈkraʊdɪd/ | đông người | That small restaurant is always much more crowded. | Ngày 9 |
+| delicious | /dɪˈlɪʃəs/ | ngon | The pho at that small restaurant is much more delicious. | Ngày 9 |
+| expensive | /ɪkˈspɛnsɪv/ | đắt | My brother's new phone is much more expensive than mine. | Ngày 9 |
+| much + so sánh hơn | /mʌtʃ/ | hơn nhiều (không dùng very) | Our trip to Da Lat was much more interesting. | Ngày 9 |
+| (not) as + adj + as | /æz ... æz/ | (không) bằng (tính từ giữ nguyên, không có than) | Its camera isn't as good as mine. | Ngày 9 |
+| cost - cost - cost | /kɔːst/ | có giá, tốn (tiền) | The black ones only cost 900,000 dong. | Ngày 9 |
+| hurt - hurt - hurt | /hɝːt/ | làm đau, bị đau | These days her old shoes hurt her feet. | Ngày 9 |
+| sell - sold - sold | /sɛl/ | bán | That shoe shop sells very nice running shoes. | Ngày 9 |
+| see - saw - seen | /siː/ | nhìn thấy, gặp | I saw a lot of people at the shopping mall. | Ngày 9 |
+| win - won - won | /wɪn/ | thắng, đoạt (giải) | My sister won a running race last year. | Ngày 9 |
+| shopping mall | /ˈʃɑːpɪŋ mɔːl/ | trung tâm thương mại (≠ supermarket = siêu thị) | I took her to the largest shopping mall in the city. | Ngày 9 |
+| shoe shop | /ʃuː ʃɑːp/ | cửa hàng giày (shoe không thêm -s khi đứng trước danh từ) | The shoe shop there was very crowded. | Ngày 9 |
+| try on - tried on | /traɪ ɑːn/ | thử (giày, quần áo) | She tried on both pairs for about 20 minutes. | Ngày 9 |
+| a pair of shoes / both pairs | /ə pɛr əv ʃuːz/ | một đôi giày / cả hai đôi | She has never had a more comfortable pair. | Ngày 9 |
+| the white ones / the black ones | /wʌnz/ | đôi màu trắng / đôi màu đen (ones thay cho danh từ số nhiều đã nhắc) | She decided to buy the black ones. | Ngày 9 |
+| go running / run - ran - run | /ɡoʊ ˈrʌnɪŋ/ - /rʌn/ | chạy bộ | My sister runs in the park every Sunday morning. | Ngày 9 |
+| foot - feet | /fʊt/ - /fiːt/ | bàn chân (số nhiều bất quy tắc: feet) | Her old shoes hurt her feet. | Ngày 9 |
+| dong | /dɑːŋ/ | đồng (tiền Việt Nam, viết 900,000 dong) | They only cost 900,000 dong. | Ngày 9 |

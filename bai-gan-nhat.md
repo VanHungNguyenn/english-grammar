@@ -1,70 +1,50 @@
-# Ngày 9: Comparisons — Chữa bài luyện lại Phần 1 (Lần 1)
+# Ngày 9: Comparisons — Phần 2 - ĐÃ CHỮA (5.4/10, Cần luyện thêm)
 
-**Những điểm bạn đã làm tốt & tiến bộ so với lần trước:**
-- Bạn đã khắc phục rất tốt **3 điểm yếu lớn** của lần trước: nhận diện chuẩn so sánh nhất `the best` với `I have ever...` (câu 1), dùng đúng cặp `fewer` + danh từ đếm được và `much` + so sánh hơn (câu 2), và sửa đúng lỗi `as faster as` → `as fast as` (câu 3).
-- Đặc biệt ở câu tự viết cuối bài (câu 6), bạn vừa tách câu với `. However,` đúng dấu câu, vừa dùng chuẩn cả `much heavier than` lẫn `less expensive than`!
+## Bài 1. Dịch đoạn văn sang tiếng Anh (gửi từng câu)
 
----
+1. Sáng Chủ nhật nào em gái tôi cũng chạy bộ ở công viên gần nhà khoảng một tiếng, nhưng dạo này đôi giày cũ làm em ấy đau chân.
+2. Thứ Bảy tuần trước, tôi đưa em ấy đến trung tâm thương mại lớn nhất thành phố để mua giày mới, và hôm đó cửa hàng giày ở đó rất đông.
+3. Đôi màu trắng nhẹ hơn và đẹp hơn đôi màu đen nhiều. Tuy nhiên, chúng là đôi đắt nhất trong cửa hàng.
+4. Em ấy thử cả hai đôi khoảng 20 phút rồi quyết định mua đôi màu đen, vì đôi đó chỉ có giá 900.000 đồng và cũng thoải mái như đôi màu trắng.
+5. Đôi giày mới không đẹp bằng đôi màu trắng, nhưng em ấy chưa bao giờ có đôi giày nào thoải mái hơn.
+6. Bây giờ em ấy đang chạy ở công viên với đôi giày mới, và dạo này em ấy chạy nhanh hơn trước nhiều.
 
-### Bài 1: Chọn đáp án đúng (A hoặc B)
+*Từ vựng:* trung tâm thương mại = shopping mall; cửa hàng giày = shoe shop; chạy bộ = go running / run; thử (giày, quần áo) = try on
 
-**1.**
-> Đề gốc: Yesterday's concert was ______ show I have ever watched.
-> - A. the better
-> - B. the best
+## Bài 2. 5 động từ bất quy tắc mới
 
-- Bài làm: **1. B** (`the best`)
-- ✅ Có dấu hiệu `I have ever watched` ("từng xem") nên dùng so sánh nhất `the best`.
+| V1 | V2 | V3 | US IPA (V1) | Nghĩa |
+|---|---|---|---|---|
+| cost | cost | cost | /kɔːst/ | có giá, tốn (tiền) |
+| hurt | hurt | hurt | /hɝːt/ | làm đau; bị đau |
+| sell | sold | sold | /sɛl/ | bán |
+| see | saw | seen | /siː/ | nhìn thấy, gặp |
+| win | won | won | /wɪn/ | thắng, đoạt (giải) |
 
-**2.**
-> Đề gốc: There are ______ people at the museum today than yesterday, so the rooms are ______ quieter.
-> - A. less / very
-> - B. fewer / much
+## Bài làm từng câu
+**Câu 1.** Every Sunday morning, my younger sister runs in the park near home about an hour, but those day, the old shoes hurt her feet.
+Sửa: Every Sunday morning, my younger sister runs in the park near our house **for** about an hour, but **these days** **her** old shoes hurt her feet.
+(❌ those day → these days; thiếu for + khoảng thời gian; near home → near our house; the → her)
+**Câu 2.** Last Saturday, I took her to the largest supermarket in the city to buy a new shoes, and that day, shoes store there was very crowded
+Sửa: Last Saturday, I took her to the largest **shopping mall** in the city to buy **new shoes**, and that day **the shoe shop** there was very crowded.
+(❌ supermarket → shopping mall; a new shoes → new shoes; shoes store → the shoe shop)
+**Câu 3.** The white shoes are as light and nice as the black shoes. However, they are the most expensive in the shop.
+Sửa: The white **ones were much lighter and much nicer than** the black ones. However, they **were** the most expensive **ones** in the shop.
+(❌ as ... as = "bằng" → sai nghĩa, cần much + so sánh hơn + than; are → were vì kể chuyện quá khứ)
+**Câu 4.** She try on both 2 shoes for about 20 minutes, then she decide to buy a black shoes. because that shoes were just about 900000 vnd and she also felt as confortable as white shoes.
+Sửa: She **tried** on both **pairs** for about 20 minutes, then she **decided** to buy **the black ones**, because **they only cost** 900,000 dong and **they were also as comfortable as the white ones**.
+(❌ try/decide → tried/decided; both 2 shoes → both pairs; a black shoes → the black ones; ". because" → ", because"; that shoes → they; chỉ có giá = only cost; she felt as comfortable as white shoes → sai nghĩa, chủ ngữ là đôi giày)
+**Câu 5.** the new shoes are not as nice as the white shoes, but she never has a shoes ...
+Sửa: The new shoes **aren't as nice as the white ones**, but she **has never had a more comfortable pair**.
+(✅ are + not as nice as; ❌ never has → has never had; a shoes → a pair; thiếu "thoải mái hơn" = more comfortable)
+**Câu 6.** Now, she is running in the park with new pairs, and these days, she runs faster than before
+Sửa: Now she is running in the park **in her new shoes**, and these days she runs **much** faster than before.
+(✅ is running, these days, runs, faster than before; ❌ new pairs → her new shoes; thiếu much = nhiều)
 
-- Bài làm: **2. B** (`fewer / much`)
-- ✅ `people` là danh từ đếm được số nhiều → dùng `fewer`; nhấn mạnh so sánh hơn `quieter` → dùng `much` (không dùng `very`).
+## Kết quả
+**Điểm: 5.4/10** (câu 1: 0.75 · câu 2: 0.5 · câu 3: 0.5 · câu 4: 0.25 · câu 5: 0.5 · câu 6: 0.75, mỗi câu tối đa 1)
+**Làm tốt:** so sánh nhất (the largest ... in, the most expensive ... in), not as nice as, faster than before, However sau dấu chấm, thì hiện tại đúng ở câu 1, 5, 6.
+**Cần luyện:** "hơn ... nhiều" = much + so sánh hơn (không dùng as ... as); giữ thì quá khứ khi kể chuyện (tried, decided); shoes luôn số nhiều (không a / that → they, ones, a pair); "chưa bao giờ có ... hơn" = has never had a more + adj + N.
 
----
-
-### Bài 2: Tìm lỗi sai trong mỗi câu và sửa lại cho đúng
-
-**3.**
-> Đề gốc: My sister's new bicycle is not as faster as mine because hers is heavier.
-
-- Bài làm: **3. as fast as**
-- ✅ Tìm đúng lỗi `as faster as` và sửa thành `as fast as` (giữa `as ... as` giữ nguyên mẫu tính từ).
-
-**4.**
-> Đề gốc: That action movie was very exciting, however, the tickets were much more expensive than usual.
-
-- Bài làm: **4. much more expensive => more expensive**
-- ❌ **Bản sửa đúng:** `That action movie was very exciting. However, the tickets were much more expensive than usual.` (hoặc `...; however, ...`).
-- **Lý do (lỗi dấu câu — comma splice):** `much more expensive` trong câu gốc hoàn toàn đúng (`much` nhấn mạnh "đắt hơn nhiều", giống `much quieter` ở câu 2). Lỗi thật của câu nằm ở `, however,` nối hai câu độc lập bằng dấu phẩy — trước `however` phải dùng dấu chấm (hoặc chấm phẩy).
-
----
-
-### Bài 3: Tự viết câu theo yêu cầu
-
-**5.**
-> Đề gốc: Viết **1 câu** tiếng Anh có dùng **`as ... as`** (hoặc **`not as ... as`**) để so sánh hai món đồ hoặc hai căn phòng (ví dụ: hai đôi giày, hai cuốn sách, phòng khách và phòng ngủ).
-
-- Bài làm: **5. This shoes is as expensive as than that shoes**
-- ❌ **Bản sửa đúng:** `These shoes are as expensive as those shoes.` *(hoặc `This pair of shoes is as expensive as that one.`)*
-- **Lý do:**
-  - **Lỗi ngữ pháp (khuôn so sánh):** Bạn đã giữ nguyên `expensive` giữa `as ... as` (tiến bộ!), nhưng lại thêm thừa chữ `than` ở cuối (`as expensive as than`). So sánh bằng chỉ dùng `as + adj + as`, không có `than`.
-  - **Lỗi ngữ pháp (số nhiều):** `shoes` (đôi giày) luôn ở dạng số nhiều nên phải đi với `these / those` và `are` (nếu muốn dùng số ít `this / that / is` thì nói `this pair of shoes is ...`).
-
-**6.**
-> Đề gốc: Viết **1 đoạn ngắn gồm 2 vế nối bằng `however`** (đúng dấu câu) nói về một cuốn sách hoặc một chuyến đi, trong đó có dùng **`much` + so sánh hơn** hoặc **`fewer` / `less`**.
-
-- Bài làm: **6. This book is much heavier than that book. However, it's less expensive than that book**
-- ✅ Đúng mọi yêu cầu: nối 2 câu với `. However,` đúng dấu câu, dùng chuẩn `much heavier than` và `less expensive than` (không trừ điểm thiếu dấu chấm cuối câu theo Quy tắc 3). *(Gợi ý nhỏ cho tự nhiên hơn: vế sau có thể thay `that book` bằng `that one` để đỡ lặp từ).*
-
----
-
-### Tổng kết bài luyện lại (Lần 1 — Phần 1)
-- **Điểm: 6.7/10** (đúng 4/6 câu: câu 1, 2, 3, 6)
-- **Kết luận: `Cần luyện thêm`**
-- **Điểm yếu còn lại:**
-  - Nhận diện lỗi comma splice trước `however` trong câu có sẵn (và không xóa nhầm `much` trước `more + tính từ dài`).
-  - Dùng `as + adj + as` không kèm `than` ở cuối; dùng `these/those + are` với danh từ luôn số nhiều như `shoes`.
+**Bản hoàn chỉnh:**
+Every Sunday morning, my younger sister runs in the park near our house for about an hour, but these days her old shoes hurt her feet. Last Saturday, I took her to the largest shopping mall in the city to buy new shoes, and that day the shoe shop there was very crowded. The white ones were much lighter and much nicer than the black ones. However, they were the most expensive ones in the shop. She tried on both pairs for about 20 minutes, then she decided to buy the black ones, because they only cost 900,000 dong and they were also as comfortable as the white ones. The new shoes aren't as nice as the white ones, but she has never had a more comfortable pair. Now she is running in the park in her new shoes, and these days she runs much faster than before.
