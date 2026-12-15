@@ -19,7 +19,7 @@ Nguồn sự thật để `/daily` biết hôm nay là ngày mấy.
 | 7 | Quantifiers | thường | xong | Học trước Ngày 5 (Ngày 5 đã merge); bỏ warmup. Điểm: 5.5/10 (P1 5, P2 6); luyện lại P1: chưa đạt (vòng 1 6.5, vòng 2 6.7); luyện lại P2: chưa đạt (vòng 1 6, vòng 2 6, đề trộn thì). Lượng từ dùng khá chắc; chú ý: "vẫn chưa" = haven't ... yet, "hôm nay đã" = have/has V3, khung câu "có" = there is/was (không it/buổi + have), dịch đủ chữ (khá, lại, vẫn, phải, yên tĩnh) |
 | 8 | Prepositions | thường | xong | Điểm: 5.75/10 (P1 7.5, P2 4); luyện lại P2: đạt (vòng 1 7.5). Bỏ warmup (cùng ngày với Ngày 7). Giới từ thời gian / nơi chốn khá chắc; chú ý: for + khoảng thời gian, arrive at + nơi, "vẫn chưa" = hasn't V3 yet, dịch đủ chữ (khoảng, dạo này) |
 | 9 | Comparisons | thường | xong | Điểm: 5.7/10 (P1 6, P2 5.4); luyện lại P1: đạt (vòng 1 6.7, vòng 2 9); luyện lại P2: đạt (vòng 1 4.8, vòng 2 8.8). Thì giữ rất chắc; chú ý: "hơn ... nhiều" = much + so sánh hơn, jeans/glasses/shoes → they/them, "cả nhà tôi" = my whole family |
-| 10 | Conditionals 0/1/2 | thường | chưa học | |
+| 10 | Conditionals 0/1/2 | thường | đang học | đã xong warmup & bài giảng (chờ làm Phần 1) |
 | 11 | Passive voice | thường | chưa học | |
 | 12 | Relative Clauses | thường | chưa học | |
 | 13 | Reported Speech | thường | chưa học | |
