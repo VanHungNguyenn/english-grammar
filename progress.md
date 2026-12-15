@@ -1,4 +1,4 @@
-# Tiến độ 14 ngày
+# Tiến độ 22 ngày
 
 Nguồn sự thật để `/daily` biết hôm nay là ngày mấy.
 - Trạng thái: `chưa học` / `đang học` / `xong`.
@@ -6,6 +6,7 @@ Nguồn sự thật để `/daily` biết hôm nay là ngày mấy.
 - Bận thì để nguyên, hôm sau học tiếp đúng ngày đó. Không học bù 2 chủ điểm một lúc.
 - Ngày đệm: ôn tổng hợp các chủ điểm trước đó, không có chủ điểm mới (Ngày 14 dạy gọn Phrasal Verbs + Tag Questions trước khi tổng ôn).
 - Thứ tự đã đổi ngày 2026-12-02 theo nguyên tắc học nền trước (xem `CLAUDE.md`).
+- Ngày 15-22 (giai đoạn 2) thêm ngày 2026-12-15: các chủ điểm dùng nhiều trong đời sống / công việc còn thiếu. Sau Ngày 22 chuyển sang giai đoạn luyện dùng (viết email / đoạn văn, tập trung lỗi lặp trong `mistakes.md`), không thêm chủ điểm mới.
 
 | Ngày | Chủ điểm | Loại | Trạng thái | Ghi chú |
 |---|---|---|---|---|
@@ -23,3 +24,11 @@ Nguồn sự thật để `/daily` biết hôm nay là ngày mấy.
 | 12 | Relative Clauses | thường | chưa học | |
 | 13 | Reported Speech | thường | chưa học | |
 | 14 | Phrasal Verbs + Tag Questions + Tổng ôn | đệm | chưa học | |
+| 15 | Tính từ -ed / -ing + too / enough + so / such ... that | thường | chưa học | |
+| 16 | used to / be used to / get used to | thường | chưa học | |
+| 17 | Nói về tương lai: will / be going to / hiện tại tiếp diễn | thường | chưa học | |
+| 18 | Mệnh đề danh từ (what / whether / that) | thường | chưa học | Cần Ngày 13 |
+| 19 | Điều kiện loại 3 + wish + should have / could have V3 | thường | chưa học | Cần Ngày 10 |
+| 20 | Đại từ phản thân + both/either/neither... + So do I / Neither do I | thường | chưa học | |
+| 21 | Rút gọn mệnh đề quan hệ + have something done | thường | chưa học | Cần Ngày 11, 12 |
+| 22 | Ôn giai đoạn 2 (Ngày 15-21) | đệm | chưa học | |
