@@ -251,3 +251,13 @@ Reviewer tự thêm từ mới. Động từ bất quy tắc ghi dạng V1 - V2 
 | go running / run - ran - run | /ɡoʊ ˈrʌnɪŋ/ - /rʌn/ | chạy bộ | My sister runs in the park every Sunday morning. | Ngày 9 |
 | foot - feet | /fʊt/ - /fiːt/ | bàn chân (số nhiều bất quy tắc: feet) | Her old shoes hurt her feet. | Ngày 9 |
 | dong | /dɑːŋ/ | đồng (tiền Việt Nam, viết 900,000 dong) | They only cost 900,000 dong. | Ngày 9 |
+| sunglasses (luôn số nhiều) | /ˈsʌnˌɡlæsɪz/ | kính râm (đi với they / them / a pair of) | He wears them every day. | Ngày 9 |
+| hometown | /ˈhoʊmtaʊn/ | quê nhà | The sea there was much more beautiful than the sea in my hometown. | Ngày 9 |
+| enjoyable | /ɪnˈdʒɔɪəbəl/ | vui, thú vị (chuyến đi, buổi tiệc) | My whole family has never had a more enjoyable trip than that. | Ngày 9 |
+| even when | /ˈiːvən wɛn/ | kể cả khi | He wears them every day, even when he goes to work. | Ngày 9 |
+| my whole family | /maɪ hoʊl ˈfæməli/ | cả nhà tôi | Last summer, my whole family went to Nha Trang for three days. | Ngày 9 |
+| hotpot | /ˈhɑːtpɑːt/ | lẩu | My mom's hotpot is much more delicious than restaurant hotpot. | Ngày 9 |
+| hotpot broth | /ˈhɑːtpɑːt brɔːθ/ | nước lẩu | She spilled hotpot broth on her new jeans. | Ngày 9 |
+| spill - spilled - spilled | /spɪl/ | làm đổ (chất lỏng) | Last night my sister spilled hotpot broth on them. | Ngày 9 |
+| comedy | /ˈkɑːmədi/ | phim hài | We watched a comedy while eating. | Ngày 9 |
+| funny - funnier - the funniest | /ˈfʌni/ | buồn cười, hài hước | I have never watched a funnier film than that. | Ngày 9 |
